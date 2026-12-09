@@ -1,0 +1,203 @@
+{
+  "protocol": "NOSP-1",
+  "solana": {
+    "seedHex": "0000000000000000000000000000000000000000000000000000000000000001",
+    "sender": "6ASf5EcmmEHTgDJ4X4ZT5vT6iHVJBXPg5AN5YoTCpGWt",
+    "request": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "SOL",
+          "name": "Solana",
+          "family": "sol",
+          "networkId": "sol:mainnet",
+          "nativeSymbol": "SOL",
+          "decimals": 9
+        },
+        "sender": "6ASf5EcmmEHTgDJ4X4ZT5vT6iHVJBXPg5AN5YoTCpGWt",
+        "scheme": "solana-message",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "Hello Solana NOSP-1"
+        },
+        "requestId": "5b91cb3ee508d71716a8c2616d38836d6a03ae97010a4be3a96f2e86b381635e",
+        "id": "372c8a06309d5ea8ce00f7f46d86ead1e63906cf0b6225cafa1e88fbb06824b3",
+        "digest": "372c8a06309d5ea8ce00f7f46d86ead1e63906cf0b6225cafa1e88fbb06824b3"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"372c8a06309d5ea8ce00f7f46d86ead1e63906cf0b6225cafa1e88fbb06824b3\",\"id\":\"372c8a06309d5ea8ce00f7f46d86ead1e63906cf0b6225cafa1e88fbb06824b3\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"SOL\",\"decimals\":9,\"family\":\"sol\",\"name\":\"Solana\",\"nativeSymbol\":\"SOL\",\"networkId\":\"sol:mainnet\"},\"payload\":{\"text\":\"Hello Solana NOSP-1\"},\"requestId\":\"5b91cb3ee508d71716a8c2616d38836d6a03ae97010a4be3a96f2e86b381635e\",\"scheme\":\"solana-message\",\"sender\":\"6ASf5EcmmEHTgDJ4X4ZT5vT6iHVJBXPg5AN5YoTCpGWt\",\"version\":1}",
+      "cborHex": "aa626964784033373263386130363330396435656138636530306637663436643836656164316536333930366366306236323235636166613165383866626230363832346233646b696e646d6d657373616765526573756c746664696765737478403337326338613036333039643565613863653030663766343664383665616431653633393036636630623632323563616661316538386662623036383234623366736368656d656e736f6c616e612d6d6573736167656673656e646572782c364153663545636d6d45485467444a3458345a54357654366948564a4258506735414e35596f544370475774676e6574776f726ba6646e616d6566536f6c616e6165636861696e63534f4c6666616d696c7963736f6c68646563696d616c7309696e6574776f726b49646b736f6c3a6d61696e6e65746c6e617469766553796d626f6c63534f4c677061796c6f6164a164746578747348656c6c6f20536f6c616e61204e4f53502d316776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784035623931636233656535303864373137313661386332363136643338383336643661303361653937303130613462653361393666326538366233383136333565",
+      "cborByteLength": 471,
+      "urFrames": [
+        "ur:nabox-signing/1-2/lpadaocfadtscyisuoqzbzhkaddwpkidinieksfzeoemeyiaethsdyeneodyesieecihhsetiaihdydyiyemiyeeenieetenihhsieehiheneoesdyeniaiydyideneyeyeciahsiyhsehihetetiyididdyeneteyeeideoiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzeoemeyiaethsdyeneodyesieecihhsetiaihdydyiyemiyeeenieetenihhsieehiheneoesdyeniaiydyideneyeyeciahsiyhsehihetetiyididdyeneteyeeideoiyjkiaisihjnihjtjkjljzhsjthsdpjnihjkjkhsioihiyjkihjtieihjpksdwenfpguiyecfeiajnjnfefdghiofygeeehdeehtgheckogheninfdhfgefwhdgdioecfpglechkjlghfxjoflhgjyiojtihjyktjljpjeoliejthsjnihiygujljzhsjthsihiaishsinjtiagugwgsiyiyhsjninjzkkiajkjljzisieihiainjnhsjzjkasinjtihjyktjljpjegaiejetikigogw",
+        "ur:nabox-signing/2-2/lpaoaocfadtscyisuoqzbzhdpyjkjljzftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziagugwgsiojohskkjzjlhsieoyiejyihksjyjkfdihjzjzjlcxgujljzhsjthscxglgwgugddpehiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzecidesehiaideoihihecdyetieemehemehenhsetiaeyenehenieeoeteteoenieenhsdyeohsihesemdyehdyhseeidiheohseseniyeyihetenideoeteheneoecihdmjtfpyk"
+      ]
+    },
+    "result": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "SOL",
+          "name": "Solana",
+          "family": "sol",
+          "networkId": "sol:mainnet",
+          "nativeSymbol": "SOL",
+          "decimals": 9
+        },
+        "sender": "6ASf5EcmmEHTgDJ4X4ZT5vT6iHVJBXPg5AN5YoTCpGWt",
+        "scheme": "solana-message",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "Hello Solana NOSP-1",
+          "signature": "3BxqKWNDcCfHJNWhztWe4Uq6KdbNkQnzZFTWMkSWBH22CWYnHiHk8n7VsUpUpZpRZ5y5vQSFLaWKrjLZM8ABPhuq"
+        },
+        "requestId": "5b91cb3ee508d71716a8c2616d38836d6a03ae97010a4be3a96f2e86b381635e",
+        "id": "8727e99c39e3dd1c6cf30c6d60576bffb3da3db1fb77a027635a74c0b732f421",
+        "digest": "8727e99c39e3dd1c6cf30c6d60576bffb3da3db1fb77a027635a74c0b732f421"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"8727e99c39e3dd1c6cf30c6d60576bffb3da3db1fb77a027635a74c0b732f421\",\"id\":\"8727e99c39e3dd1c6cf30c6d60576bffb3da3db1fb77a027635a74c0b732f421\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"SOL\",\"decimals\":9,\"family\":\"sol\",\"name\":\"Solana\",\"nativeSymbol\":\"SOL\",\"networkId\":\"sol:mainnet\"},\"payload\":{\"signature\":\"3BxqKWNDcCfHJNWhztWe4Uq6KdbNkQnzZFTWMkSWBH22CWYnHiHk8n7VsUpUpZpRZ5y5vQSFLaWKrjLZM8ABPhuq\",\"text\":\"Hello Solana NOSP-1\"},\"requestId\":\"5b91cb3ee508d71716a8c2616d38836d6a03ae97010a4be3a96f2e86b381635e\",\"scheme\":\"solana-message\",\"sender\":\"6ASf5EcmmEHTgDJ4X4ZT5vT6iHVJBXPg5AN5YoTCpGWt\",\"version\":1}",
+      "cborHex": "aa626964784038373237653939633339653364643163366366333063366436303537366266666233646133646231666237376130323736333561373463306237333266343231646b696e646d6d657373616765526573756c746664696765737478403837323765393963333965336464316336636633306336643630353736626666623364613364623166623737613032373633356137346330623733326634323166736368656d656e736f6c616e612d6d6573736167656673656e646572782c364153663545636d6d45485467444a3458345a54357654366948564a4258506735414e35596f544370475774676e6574776f726ba6646e616d6566536f6c616e6165636861696e63534f4c6666616d696c7963736f6c68646563696d616c7309696e6574776f726b49646b736f6c3a6d61696e6e65746c6e617469766553796d626f6c63534f4c677061796c6f6164a264746578747348656c6c6f20536f6c616e61204e4f53502d31697369676e61747572657858334278714b574e44634366484a4e57687a745765345571364b64624e6b516e7a5a4654574d6b5357424832324357596e4869486b386e375673557055705a70525a357935765153464c61574b726a4c5a4d384142506875716776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784035623931636233656535303864373137313661386332363136643338383336643661303361653937303130613462653361393666326538366233383136333565",
+      "cborByteLength": 571,
+      "urFrames": [
+        "ur:nabox-signing/1-2/lpadaocfaofrcywmheonsbhkaddwpkidinieksfzetemeyemihesesiaeoesiheoieieehiaeniaiyeodyiaenieendyecemenidiyiyideoiehseoieidehiyidememhsdyeyemeneoechsemeeiadyidemeoeyiyeeeyehiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzetemeyemihesesiaeoesiheoieieehiaeniaiyeodyiaenieendyecemenidiyiyideoiehseoieidehiyidememhsdyeyemeneoechsemeeiadyidemeoeyiyeeeyehiyjkiaisihjnihjtjkjljzhsjthsdpjnihjkjkhsioihiyjkihjtieihjpksdwenfpguiyecfeiajnjnfefdghiofygeeehdeehtgheckogheninfdhfgefwhdgdioecfpglechkjlghfxjoflhgjyiojtihjyktjljpjeoliejthsjnihiygujljzhsjthsihiaishsinjtiagugwgsiyiyhsjninjzkkiajkjljzisieihiainjnhsjzjkasinjtihjyktjljpjegaiejejloyzswf",
+        "ur:nabox-signing/2-2/lpaoaocfaofrcywmheonsbhkadbsjkjljzftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziagugwgsiojohskkjzjlhsieoeiejyihksjyjkfdihjzjzjlcxgujljzhsjthscxglgwgugddpehinjkiniojthsjykpjpihkshdeofwksjsgrhgglfyiafxiyfdgeglhgisknjyhgiheegojsengrieidgljegyjtknhtfgghhggtjeguhgfwfdeyeyfxhghkjtfdinfdjeetjtemhfjkgojogojohtjogmhteckkeckogygufggshshggrjpimgshtgtetfpfwgdiskpjsiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzecidesehiaideoihihecdyetieemehemehenhsetiaeyenehenieeoeteteoenieenhsdyeohsihesemdyehdyhseeidiheohseseniyeyihetenideoeteheneoecihaychfdbz"
+      ]
+    }
+  },
+  "sui": {
+    "seedHex": "0000000000000000000000000000000000000000000000000000000000000001",
+    "sender": "0xd0c2c91eda34bbfbaec6cfb9c7bb913e57dab3cbec4018a4b3f5e55531cd63af",
+    "request": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "SUI",
+          "name": "Sui",
+          "family": "sui",
+          "networkId": "sui:mainnet",
+          "nativeSymbol": "SUI",
+          "decimals": 9
+        },
+        "sender": "0xd0c2c91eda34bbfbaec6cfb9c7bb913e57dab3cbec4018a4b3f5e55531cd63af",
+        "scheme": "sui-personal-message",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "Hello Sui NOSP-1"
+        },
+        "requestId": "c923607b2f0390b083ed3115f58852cb7d7cbd21bcb992516655e5ac3f05f164",
+        "id": "2c5629a6e6b599f7b8ac462175051d54ae75ddb74307a315d26e88fa79213f7c",
+        "digest": "2c5629a6e6b599f7b8ac462175051d54ae75ddb74307a315d26e88fa79213f7c"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"2c5629a6e6b599f7b8ac462175051d54ae75ddb74307a315d26e88fa79213f7c\",\"id\":\"2c5629a6e6b599f7b8ac462175051d54ae75ddb74307a315d26e88fa79213f7c\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"SUI\",\"decimals\":9,\"family\":\"sui\",\"name\":\"Sui\",\"nativeSymbol\":\"SUI\",\"networkId\":\"sui:mainnet\"},\"payload\":{\"text\":\"Hello Sui NOSP-1\"},\"requestId\":\"c923607b2f0390b083ed3115f58852cb7d7cbd21bcb992516655e5ac3f05f164\",\"scheme\":\"sui-personal-message\",\"sender\":\"0xd0c2c91eda34bbfbaec6cfb9c7bb913e57dab3cbec4018a4b3f5e55531cd63af\",\"version\":1}",
+      "cborHex": "aa626964784032633536323961366536623539396637623861633436323137353035316435346165373564646237343330376133313564323665383866613739323133663763646b696e646d6d657373616765526573756c746664696765737478403263353632396136653662353939663762386163343632313735303531643534616537356464623734333037613331356432366538386661373932313366376366736368656d65747375692d706572736f6e616c2d6d6573736167656673656e6465727842307864306332633931656461333462626662616563366366623963376262393133653537646162336362656334303138613462336635653535353331636436336166676e6574776f726ba6646e616d656353756965636861696e635355496666616d696c796373756968646563696d616c7309696e6574776f726b49646b7375693a6d61696e6e65746c6e617469766553796d626f6c63535549677061796c6f6164a164746578747048656c6c6f20537569204e4f53502d316776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784063393233363037623266303339306230383365643331313566353838353263623764376362643231626362393932353136363535653561633366303566313634",
+      "cborByteLength": 493,
+      "urFrames": [
+        "ur:nabox-signing/1-2/lpadaocfadwecyvlwlvowshkaddwpkidinieksfzeyiaeceneyeshsenihenidecesesiyemidethsiaeeeneyehemecdyecehieeceehsihemecieieidemeeeodyemhseoehecieeyenihetetiyhsemeseyeheoiyemiaiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzeyiaeceneyeshsenihenidecesesiyemidethsiaeeeneyehemecdyecehieeceehsihemecieieidemeeeodyemhseoehecieeyenihetetiyhsemeseyeheoiyemiaiyjkiaisihjnihjyjkkpindpjoihjpjkjljthsjzdpjnihjkjkhsioihiyjkihjtieihjpksfwdyksiedyiaeyiaesehihiehseoeeididiyidhsihiaeniaiyidesiaemidideseheoihecemiehsideoiaidihiaeedyehethseeideoiyecihecececeoehiaieeneohsiyiojtihjyktjljpjeoliejthsjnihiagukpinihiaishsinjtiagugogaiyiyhsjninjzkkkijtstpy",
+        "ur:nabox-signing/2-2/lpaoaocfadwecyvlwlvowshdseiajkkpinisieihiainjnhsjzjkasinjtihjyktjljpjegaiejejkkpinftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziagugogaiojohskkjzjlhsieoyiejyihksjyjofdihjzjzjlcxgukpincxglgwgugddpehiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfziaeseyeoendyemideyiydyeoesdyiddyeteoihieeoeheheciyeceteteceyiaidemieemiaidieeyehidiaideseseyecehenenececihechsiaeoiydyeciyeheneektrtdyfs"
+      ]
+    },
+    "result": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "SUI",
+          "name": "Sui",
+          "family": "sui",
+          "networkId": "sui:mainnet",
+          "nativeSymbol": "SUI",
+          "decimals": 9
+        },
+        "sender": "0xd0c2c91eda34bbfbaec6cfb9c7bb913e57dab3cbec4018a4b3f5e55531cd63af",
+        "scheme": "sui-personal-message",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "Hello Sui NOSP-1",
+          "signature": "APfzF9gSXtcF3+y83KF7BpbraZGVoJVFf9YqR6fUOdMZRnVGla3o1xifcA77DF5yFBqjRiNmL7UiH5J+jIMmUQdMtav2rXn79au8yvzCadhc0mUe1LiFtYafJBrt8KW6KQ==",
+          "messageDigest": "0xb70197e34b2ca9ef609f251f1c262c93c01fb677f9d030c034150f84e4a77976"
+        },
+        "requestId": "c923607b2f0390b083ed3115f58852cb7d7cbd21bcb992516655e5ac3f05f164",
+        "id": "c84231de8d95e7c380fb0575bb74a0f58fa8ddd54af94a4d8037a1e85d37389e",
+        "digest": "c84231de8d95e7c380fb0575bb74a0f58fa8ddd54af94a4d8037a1e85d37389e"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"c84231de8d95e7c380fb0575bb74a0f58fa8ddd54af94a4d8037a1e85d37389e\",\"id\":\"c84231de8d95e7c380fb0575bb74a0f58fa8ddd54af94a4d8037a1e85d37389e\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"SUI\",\"decimals\":9,\"family\":\"sui\",\"name\":\"Sui\",\"nativeSymbol\":\"SUI\",\"networkId\":\"sui:mainnet\"},\"payload\":{\"messageDigest\":\"0xb70197e34b2ca9ef609f251f1c262c93c01fb677f9d030c034150f84e4a77976\",\"signature\":\"APfzF9gSXtcF3+y83KF7BpbraZGVoJVFf9YqR6fUOdMZRnVGla3o1xifcA77DF5yFBqjRiNmL7UiH5J+jIMmUQdMtav2rXn79au8yvzCadhc0mUe1LiFtYafJBrt8KW6KQ==\",\"text\":\"Hello Sui NOSP-1\"},\"requestId\":\"c923607b2f0390b083ed3115f58852cb7d7cbd21bcb992516655e5ac3f05f164\",\"scheme\":\"sui-personal-message\",\"sender\":\"0xd0c2c91eda34bbfbaec6cfb9c7bb913e57dab3cbec4018a4b3f5e55531cd63af\",\"version\":1}",
+      "cborHex": "aa626964784063383432333164653864393565376333383066623035373562623734613066353866613864646435346166393461346438303337613165383564333733383965646b696e646d6d657373616765526573756c746664696765737478406338343233316465386439356537633338306662303537356262373461306635386661386464643534616639346134643830333761316538356433373338396566736368656d65747375692d706572736f6e616c2d6d6573736167656673656e6465727842307864306332633931656461333462626662616563366366623963376262393133653537646162336362656334303138613462336635653535353331636436336166676e6574776f726ba6646e616d656353756965636861696e635355496666616d696c796373756968646563696d616c7309696e6574776f726b49646b7375693a6d61696e6e65746c6e617469766553796d626f6c63535549677061796c6f6164a364746578747048656c6c6f20537569204e4f53502d31697369676e617475726578844150667a4639675358746346332b7938334b463742706272615a47566f4a564666395971523666554f644d5a526e56476c61336f3178696663413737444635794642716a52694e6d4c37556948354a2b6a494d6d5551644d7461763272586e373961753879767a4361646863306d5565314c6946745961664a427274384b57364b513d3d6d6d65737361676544696765737478423078623730313937653334623263613965663630396632353166316332363263393363303166623637376639643033306330333431353066383465346137373937366776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784063393233363037623266303339306230383365643331313566353838353263623764376362643231626362393932353136363535653561633366303566313634",
+      "cborByteLength": 719,
+      "urFrames": [
+        "ur:nabox-signing/1-3/lpadaxcfaotkcyclwpwdaehkaddwpkidinieksfziaeteeeyeoehieihetieesecihemiaeoetdyiyiddyecemecididemeehsdyiyecetiyhsetieieieeceehsiyeseehseeieetdyeoemhsehihetecieeoemeoetesihiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfziaeteeeyeoehieihetieesecihemiaeoetdyiyiddyecemecididemeehsdyiyecetiyhsetieieieeceehsiyeseehseeieetdyeoemhsehihetecieeoemeoetesihiyjkiaisihjnihjyjkkpindpjoihjpjkjljthsjzdpjnihjkjkhsioihiyjkihjtieihjpksfwdyksiedyiaeyiaesehihiehseoeeididiyidhsihiaeniaiyidesiaemidideseheoihecemiehsideoiaidihiaeedyehethseeideoiyecihecececeoehiaieeneohsiyiojtihjyktjljpjeoliejthsjnihiagukpinihiaishsinjtiagugogaiyiyhsjninjzkkcflntdox",
+        "ur:nabox-signing/2-3/lpaoaxcfaotkcyclwpwdaehkaddwiajkkpinisieihiainjnhsjzjkasinjtihjyktjljpjegaiejejkkpinftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziagugogaiojohskkjzjlhsieotiejyihksjyjofdihjzjzjlcxgukpincxglgwgugddpehinjkiniojthsjykpjpihkslrfpgdiyknfgesioguhdjyiafgeodnkketeogrfgemfwjoidjphshtflhfjlgehffgiyeshkjsgmeniygogwiegthtgmjthffljzhseojlehksiniyiafpememfyfgeckkfgfwjsimgmingljngsemgoinfdecgednimgagtjngogyiegtjyhskoeyjphdjtemeshskpetkkkoknfxhsieisiadyjngoihehgsinfgjyhkhsiygefwjpjyetgrhgengrgyfsfsjnjnihjkjkhsioihfyinioihjkjyksfwdyksidemdyehesemiheoeeideyiahsesihiyendyesiyeyecehiyehiaeyeneyiaeseoiadyehiyidenememiyesiedyeodyiadyeoeeehecdyiyhpstaxto",
+        "ur:nabox-signing/3-3/lpaxaxcfaotkcyclwpwdaehdkteteeiheehsememesemeniokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfziaeseyeoendyemideyiydyeoesdyiddyeteoihieeoeheheciyeceteteceyiaidemieemiaidieeyehidiaideseseyecehenenececihechsiaeoiydyeciyeheneebbfpchmw"
+      ]
+    }
+  },
+  "aptos": {
+    "seedHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "sender": "0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a",
+    "request": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "Aptos",
+          "name": "Aptos",
+          "family": "aptos",
+          "networkId": "aptos:mainnet",
+          "nativeSymbol": "APT",
+          "decimals": 8
+        },
+        "sender": "0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a",
+        "scheme": "aptos-sign-message",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "{\"address\":\"0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a\",\"application\":\"https://example.org\",\"chainId\":1,\"message\":\"Sign in to Example\",\"nonce\":\"nonce-12345\"}"
+        },
+        "requestId": "13984c3d5eaa8073f946e72c7e18b50e17f30e8777223a8f68aaed002ec625db",
+        "id": "01f84ae9579537b8d7b5b81e990aa21666f57cf4dd72b4816e19dcc0fc95d3a5",
+        "digest": "01f84ae9579537b8d7b5b81e990aa21666f57cf4dd72b4816e19dcc0fc95d3a5"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"01f84ae9579537b8d7b5b81e990aa21666f57cf4dd72b4816e19dcc0fc95d3a5\",\"id\":\"01f84ae9579537b8d7b5b81e990aa21666f57cf4dd72b4816e19dcc0fc95d3a5\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"Aptos\",\"decimals\":8,\"family\":\"aptos\",\"name\":\"Aptos\",\"nativeSymbol\":\"APT\",\"networkId\":\"aptos:mainnet\"},\"payload\":{\"text\":\"{\\\"address\\\":\\\"0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a\\\",\\\"application\\\":\\\"https://example.org\\\",\\\"chainId\\\":1,\\\"message\\\":\\\"Sign in to Example\\\",\\\"nonce\\\":\\\"nonce-12345\\\"}\"},\"requestId\":\"13984c3d5eaa8073f946e72c7e18b50e17f30e8777223a8f68aaed002ec625db\",\"scheme\":\"aptos-sign-message\",\"sender\":\"0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a\",\"version\":1}",
+      "cborHex": "aa626964784030316638346165393537393533376238643762356238316539393061613231363636663537636634646437326234383136653139646363306663393564336135646b696e646d6d657373616765526573756c746664696765737478403031663834616539353739353337623864376235623831653939306161323136363666353763663464643732623438313665313964636330666339356433613566736368656d65726170746f732d7369676e2d6d6573736167656673656e6465727842307864656236626331383438626139646534346638656264343030396464363636666534366163393231323436353030633138343736646431623936663163623361676e6574776f726ba6646e616d65654170746f7365636861696e654170746f736666616d696c79656170746f7368646563696d616c7308696e6574776f726b49646d6170746f733a6d61696e6e65746c6e617469766553796d626f6c63415054677061796c6f6164a1647465787478b57b2261646472657373223a22307864656236626331383438626139646534346638656264343030396464363636666534366163393231323436353030633138343736646431623936663163623361222c226170706c69636174696f6e223a2268747470733a2f2f6578616d706c652e6f7267222c22636861696e4964223a312c226d657373616765223a225369676e20696e20746f204578616d706c65222c226e6f6e6365223a226e6f6e63652d3132333435227d6776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784031333938346333643565616138303733663934366537326337653138623530653137663330653837373732323361386636386161656430303265633632356462",
+      "cborByteLength": 665,
+      "urFrames": [
+        "ur:nabox-signing/1-3/lpadaxcfaonlcyoeinfwjshkaddwpkidinieksfzdyehiyeteehsihesecemeseceoemidetieemidecidetehihesesdyhshseyeheneneniyecemiaiyeeieieemeyideeetehenihehesieiaiadyiyiaesecieeohseciejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzdyehiyeteehsihesecemeseceoemidetieemidecidetehihesesdyhshseyeheneneniyecemiaiyeeieieemeyideeetehenihehesieiaiadyiyiaesecieeohseciyjkiaisihjnihjphsjojyjljkdpjkiniojtdpjnihjkjkhsioihiyjkihjtieihjpksfwdyksieihidenidiaeheteeetidhsesieiheeeeiyetihidieeedydyesieieeneneniyiheeenhsiaeseyeheyeeenecdydyiaeheteeemenieieehideseniyehiaideohsiojtihjyktjljpjeoliejthsjnihihfpjojyjljkihiaishsinjtihfpjojyjljkiyiyhsjninbkoydtad",
+        "ur:nabox-signing/2-3/lpaoaxcfaonlcyoeinfwjshkaddwjzkkihhsjojyjljkisieihiainjnhsjzjkayinjtihjyktjljpjegaiejnhsjojyjljkftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziafpgdghiojohskkjzjlhsieoyiejyihksjyksrekgcphsieiejpihjkjkcpftcpdyksieihidenidiaeheteeetidhsesieiheeeeiyetihidieeedydyesieieeneneniyiheeenhsiaeseyeheyeeenecdydyiaeheteeemenieieehideseniyehiaideohscpdwcphsjojojziniahsjyinjljtcpftcpisjyjyjojkftdldlihkshsjnjojzihdmjljpiocpdwcpiaishsinjtgaiecpftehdwcpjnihjkjkhsioihcpftcpguiniojtcxinjtcxjyjlcxfekshsjnjojzihcpdwcpjtjljtiaihcpftcpjtjljtiaihdpeheyeoeeeccpkiiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaiekswltsglam",
+        "ur:nabox-signing/3-3/lpaxaxcfaonlcyoeinfwjshdfpfzeheoeseteeiaeoieecihhshsetdyemeoiyeseeenihemeyiaemihehetidecdyihehemiyeodyihetemememeyeyeohsetiyenethshsihiedydyeyihiaeneyecieidhdgaeczo"
+      ]
+    },
+    "result": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "Aptos",
+          "name": "Aptos",
+          "family": "aptos",
+          "networkId": "aptos:mainnet",
+          "nativeSymbol": "APT",
+          "decimals": 8
+        },
+        "sender": "0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a",
+        "scheme": "aptos-sign-message",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "{\"address\":\"0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a\",\"application\":\"https://example.org\",\"chainId\":1,\"message\":\"Sign in to Example\",\"nonce\":\"nonce-12345\"}",
+          "signature": "01af1aa83c745a682092c387c0b9c8cfc56f3e5ca7b5fba0414f5c2925e138f71994996bd105b9f0c840a8bcffec7a58a125ffc8b121a541ca19107212eba90d",
+          "publicKey": "03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8"
+        },
+        "requestId": "13984c3d5eaa8073f946e72c7e18b50e17f30e8777223a8f68aaed002ec625db",
+        "id": "f14bb183cde7a0b649e0601af1dc2697664916a36bff7e90ecb71ee95ccab086",
+        "digest": "f14bb183cde7a0b649e0601af1dc2697664916a36bff7e90ecb71ee95ccab086"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"f14bb183cde7a0b649e0601af1dc2697664916a36bff7e90ecb71ee95ccab086\",\"id\":\"f14bb183cde7a0b649e0601af1dc2697664916a36bff7e90ecb71ee95ccab086\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"Aptos\",\"decimals\":8,\"family\":\"aptos\",\"name\":\"Aptos\",\"nativeSymbol\":\"APT\",\"networkId\":\"aptos:mainnet\"},\"payload\":{\"publicKey\":\"03a107bff3ce10be1d70dd18e74bc09967e4d6309ba50d5f1ddc8664125531b8\",\"signature\":\"01af1aa83c745a682092c387c0b9c8cfc56f3e5ca7b5fba0414f5c2925e138f71994996bd105b9f0c840a8bcffec7a58a125ffc8b121a541ca19107212eba90d\",\"text\":\"{\\\"address\\\":\\\"0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a\\\",\\\"application\\\":\\\"https://example.org\\\",\\\"chainId\\\":1,\\\"message\\\":\\\"Sign in to Example\\\",\\\"nonce\\\":\\\"nonce-12345\\\"}\"},\"requestId\":\"13984c3d5eaa8073f946e72c7e18b50e17f30e8777223a8f68aaed002ec625db\",\"scheme\":\"aptos-sign-message\",\"sender\":\"0xdeb6bc1848ba9de44f8ebd4009dd666fe46ac921246500c18476dd1b96f1cb3a\",\"version\":1}",
+      "cborHex": "aa626964784066313462623138336364653761306236343965303630316166316463323639373636343931366133366266663765393065636237316565393563636162303836646b696e646d6d657373616765526573756c746664696765737478406631346262313833636465376130623634396530363031616631646332363937363634393136613336626666376539306563623731656539356363616230383666736368656d65726170746f732d7369676e2d6d6573736167656673656e6465727842307864656236626331383438626139646534346638656264343030396464363636666534366163393231323436353030633138343736646431623936663163623361676e6574776f726ba6646e616d65654170746f7365636861696e654170746f736666616d696c79656170746f7368646563696d616c7308696e6574776f726b49646d6170746f733a6d61696e6e65746c6e617469766553796d626f6c63415054677061796c6f6164a3647465787478b57b2261646472657373223a22307864656236626331383438626139646534346638656264343030396464363636666534366163393231323436353030633138343736646431623936663163623361222c226170706c69636174696f6e223a2268747470733a2f2f6578616d706c652e6f7267222c22636861696e4964223a312c226d657373616765223a225369676e20696e20746f204578616d706c65222c226e6f6e6365223a226e6f6e63652d3132333435227d697075626c69634b6579784030336131303762666633636531306265316437306464313865373462633039393637653464363330396261353064356631646463383636343132353533316238697369676e6174757265788030316166316161383363373435613638323039326333383763306239633863666335366633653563613762356662613034313466356332393235653133386637313939343939366264313035623966306338343061386263666665633761353861313235666663386231323161353431636131393130373231326562613930646776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784031333938346333643565616138303733663934366537326337653138623530653137663330653837373732323361386636386161656430303265633632356462",
+      "cborByteLength": 881,
+      "urFrames": [
+        "ur:nabox-signing/1-3/lpadaxcfaxjscykprywevahkaddwpkidinieksfziyeheeidideheteoiaieihemhsdyideneeesihdyendyehhsiyehieiaeyenesemeneneeesehenhseoenidiyiyemihesdyihiaidemehihiheseciaiahsiddyeteniejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfziyeheeidideheteoiaieihemhsdyideneeesihdyendyehhsiyehieiaeyenesemeneneeesehenhseoenidiyiyemihesdyihiaidemehihiheseciaiahsiddyeteniyjkiaisihjnihjphsjojyjljkdpjkiniojtdpjnihjkjkhsioihiyjkihjtieihjpksfwdyksieihidenidiaeheteeetidhsesieiheeeeiyetihidieeedydyesieieeneneniyiheeenhsiaeseyeheyeeenecdydyiaeheteeemenieieehideseniyehiaideohsiojtihjyktjljpjeoliejthsjnihihfpjojyjljkihiaishsinjtihfpjojyjljkiyiyhsjninoenymufn",
+        "ur:nabox-signing/2-3/lpaoaxcfaxjscykprywevahkaddwjzkkihhsjojyjljkisieihiainjnhsjzjkayinjtihjyktjljpjegaiejnhsjojyjljkftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziafpgdghiojohskkjzjlhsieotiejyihksjyksrekgcphsieiejpihjkjkcpftcpdyksieihidenidiaeheteeetidhsesieiheeeeiyetihidieeedydyesieieeneneniyiheeenhsiaeseyeheyeeenecdydyiaeheteeemenieieehideseniyehiaideohscpdwcphsjojojziniahsjyinjljtcpftcpisjyjyjojkftdldlihkshsjnjojzihdmjljpiocpdwcpiaishsinjtgaiecpftehdwcpjnihjkjkhsioihcpftcpguiniojtcxinjtcxjyjlcxfekshsjnjojzihcpdwcpjtjljtiaihcpftcpjtjljtiaihdpeheyeoeeeccpkiinjokpidjziniagrihkkksfzdyeohsehdyemidiyiyeoiaihehdyidihehieemdyieieehetihemeeidiadyesesfpdmdicp",
+        "ur:nabox-signing/3-3/lpaxaxcfaxjscykprywevahkadcfenemiheeieeneodyesidhsecdyieeciyehieieiaeteneneeeheyececeoehidetinjkiniojthsjykpjpihksladyehhsiyehhshseteoiaemeeechseneteydyeseyiaeoetemiadyidesiaetiaiyiaeceniyeoiheciahsemideciyidhsdyeeeheeiyeciaeyeseyeciheheoetiyemeheseseeesesenidieehdyecidesiydyiaeteedyhsetidiaiyiyihiaemhsecethseheyeciyiyiaetideheyehhseceeehiahsehesehdyemeyeheyihidhsesdyieiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeheoeseteeiaeoieecihhshsetdyemeoiyeseeenihemeyiaemihehetidecdyihehemiyeodyihetemememeyeyeohsetiyenethshsihiedydyeyihiaeneyecieidlekgahve"
+      ]
+    }
+  }
+}

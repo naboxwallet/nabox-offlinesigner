@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nabox.io/schemas/nosp-1/status-report.schema.json",
+  "title": "NOSP-1 Status Report Payload (kind: statusReport, scheme: nabox-status-v1)",
+  "description": "Advisory status handoff carrying an embedded signed packet and observed submission statuses. Receiving coordinators MUST independently verify chain state via local trusted RPC rather than trusting reported success flags.",
+  "type": "object",
+  "required": ["signedPacket", "observedAt", "statuses"],
+  "properties": {
+    "signedPacket": {
+      "$ref": "packet-v1.schema.json"
+    },
+    "observedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "statuses": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["transactionHash", "execution", "finality"],
+        "properties": {
+          "transactionHash": { "type": "string" },
+          "execution": { "type": "string" },
+          "finality": { "type": "string" },
+          "blockNumber": { "type": ["string", "null"] },
+          "feePaid": { "type": ["string", "null"] },
+          "details": { "type": "object" }
+        }
+      }
+    }
+  }
+}

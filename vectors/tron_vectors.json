@@ -1,0 +1,260 @@
+{
+  "protocol": "NOSP-1",
+  "privateKeyHex": "0000000000000000000000000000000000000000000000000000000000000001",
+  "sender": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+  "recipient": "TDvSsdrNM5eeXNL3czpa6AxLDHZA9nwe9K",
+  "trxTransfer": {
+    "request": {
+      "json": {
+        "version": 1,
+        "kind": "transactionRequest",
+        "network": {
+          "chain": "TRON",
+          "name": "TRON",
+          "family": "tron",
+          "networkId": "tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+          "nativeSymbol": "TRX",
+          "decimals": 6
+        },
+        "sender": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+        "scheme": "tron-transaction",
+        "createdAt": "1796774400000",
+        "payload": {
+          "transactionCount": 1,
+          "transactions": [
+            {
+              "rawData": {
+                "ref_block_bytes": "abcd",
+                "ref_block_hash": "0102030405060708",
+                "expiration": "1796775300000",
+                "timestamp": "1796774400000",
+                "contract": [
+                  {
+                    "type": "TransferContract",
+                    "parameter": {
+                      "type_url": "type.googleapis.com/protocol.TransferContract",
+                      "value": {
+                        "owner_address": "417e5f4552091a69125d5dfcb7b8c2659029395bdf",
+                        "to_address": "412b5ad5c4795c026514f8317c7a215e218dccd6cf",
+                        "amount": "1000000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "rawDataHex": "0a02abcd2208010203040506070840a0979dc1a5345a67080112630a2d747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e5472616e73666572436f6e747261637412320a15417e5f4552091a69125d5dfcb7b8c2659029395bdf1215412b5ad5c4795c026514f8317c7a215e218dccd6cf18c0843d7080a0e6c0a534",
+              "bandwidthPrice": "1000",
+              "accountActivationFee": "0"
+            }
+          ]
+        },
+        "requestId": "54b90e00ae7dd67f4cadbb8cf96f579298d38874b2026a79b92b58e0d2c36222",
+        "id": "8fb2b4843c73a0d5b7a446c54b5027a103b5a5abc84b665be7b246daadcaac6b",
+        "digest": "8fb2b4843c73a0d5b7a446c54b5027a103b5a5abc84b665be7b246daadcaac6b"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"8fb2b4843c73a0d5b7a446c54b5027a103b5a5abc84b665be7b246daadcaac6b\",\"id\":\"8fb2b4843c73a0d5b7a446c54b5027a103b5a5abc84b665be7b246daadcaac6b\",\"kind\":\"transactionRequest\",\"network\":{\"chain\":\"TRON\",\"decimals\":6,\"family\":\"tron\",\"name\":\"TRON\",\"nativeSymbol\":\"TRX\",\"networkId\":\"tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc\"},\"payload\":{\"transactionCount\":1,\"transactions\":[{\"accountActivationFee\":\"0\",\"bandwidthPrice\":\"1000\",\"rawData\":{\"contract\":[{\"parameter\":{\"type_url\":\"type.googleapis.com/protocol.TransferContract\",\"value\":{\"amount\":\"1000000\",\"owner_address\":\"417e5f4552091a69125d5dfcb7b8c2659029395bdf\",\"to_address\":\"412b5ad5c4795c026514f8317c7a215e218dccd6cf\"}},\"type\":\"TransferContract\"}],\"expiration\":\"1796775300000\",\"ref_block_bytes\":\"abcd\",\"ref_block_hash\":\"0102030405060708\",\"timestamp\":\"1796774400000\"},\"rawDataHex\":\"0a02abcd2208010203040506070840a0979dc1a5345a67080112630a2d747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e5472616e73666572436f6e747261637412320a15417e5f4552091a69125d5dfcb7b8c2659029395bdf1215412b5ad5c4795c026514f8317c7a215e218dccd6cf18c0843d7080a0e6c0a534\"}]},\"requestId\":\"54b90e00ae7dd67f4cadbb8cf96f579298d38874b2026a79b92b58e0d2c36222\",\"scheme\":\"tron-transaction\",\"sender\":\"TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC\",\"version\":1}",
+      "cborHex": "aa626964784038666232623438343363373361306435623761343436633534623530323761313033623561356162633834623636356265376232343664616164636161633662646b696e64727472616e73616374696f6e526571756573746664696765737478403866623262343834336337336130643562376134343663353462353032376131303362356135616263383462363635626537623234366461616463616163366266736368656d657074726f6e2d7472616e73616374696f6e6673656e6465727822544d5651476d31714151595664657443654752526b54575959724c5875484b324843676e6574776f726ba6646e616d656454524f4e65636861696e6454524f4e6666616d696c796474726f6e68646563696d616c7306696e6574776f726b4964784574726f6e3a303030303030303030303030303030303165626638383530386130333836356337316434353265323566346435313139343139366131643232623636353364636c6e617469766553796d626f6c63545258677061796c6f6164a26c7472616e73616374696f6e7381a46772617744617461a568636f6e747261637481a26474797065705472616e73666572436f6e747261637469706172616d65746572a26576616c7565a366616d6f756e7467313030303030306a746f5f61646472657373782a3431326235616435633437393563303236353134663833313763376132313565323138646363643663666d6f776e65725f61646472657373782a34313765356634353532303931613639313235643564666362376238633236353930323933393562646668747970655f75726c782d747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e5472616e73666572436f6e74726163746974696d657374616d706d313739363737343430303030306a65787069726174696f6e6d313739363737353330303030306e7265665f626c6f636b5f6861736870303130323033303430353036303730386f7265665f626c6f636b5f627974657364616263646a7261774461746148657879010a30613032616263643232303830313032303330343035303630373038343061303937396463316135333435613637303830313132363330613264373437393730363532653637366636663637366336353631373036393733326536333666366432663730373236663734366636333666366332653534373236313665373336363635373234333666366537343732363136333734313233323061313534313765356634353532303931613639313235643564666362376238633236353930323933393562646631323135343132623561643563343739356330323635313466383331376337613231356532313864636364366366313863303834336437303830613065366330613533346e62616e64776964746850726963656431303030746163636f756e7441637469766174696f6e4665656130707472616e73616374696f6e436f756e74016776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784035346239306530306165376464363766346361646262386366393666353739323938643338383734623230323661373962393262353865306432633336323232",
+      "cborByteLength": 1204,
+      "urFrames": [
+        "ur:nabox-signing/1-5/lpadahcfaaqzcygltyzmhkhkaddwpkidinieksfzetiyideyideeeteeeoiaemeohsdyieecidemhseeeeeniaeceeidecdyeyemhsehdyeoidechsechsidiaeteeidenenecidihemideyeeeniehshsieiahshsiaenidiejeinjtiejpjyjphsjtjkhsiajyinjljtgmihjskpihjkjyiyieinioihjkjyksfzetiyideyideeeteeeoiaemeohsdyieecidemhseeeeeniaeceeidecdyeyemhsehdyeoidechsechsidiaeteeidenenecidihemideyeeeniehshsieiahshsiaenidiyjkiaisihjnihjojyjpjljtdpjyjphsjtjkhsiajyinjljtiyjkihjtieihjpkscpghgthfgyfljnehjsfpgyhkhfieihjyfxihflgmgmjeghhghkhkjpgshdkpfdgreyfdfxiojtihjyktjljpjeoliejthsjnihieghgmgwglihiaishsinjtieghgmgwgliyiyhsjninjzkkiejyjpjljtisieihiainjnhsjzjkaminjtihjyktjljpjegaieksfejyjpihpfwdmo",
+        "ur:nabox-signing/2-5/lpaoahcfaaqzcygltyzmhkhkaddwjljtftdydydydydydydydydydydydydydydydyehihidiyetetecdyethsdyeoeteneciaemehieeeeceyiheyeciyeeieeceheheseeehesenhsehieeyeyideneneceoieiajzjthsjyinkoihgukkjnidjljziaghgmhdiojohskkjzjlhsieoejzjyjphsjtjkhsiajyinjljtjklyoxiojphsktfyhsjyhsonisiajljtjyjphsiajylyoeiejykkjoihjoghjphsjtjkiyihjpfxjljtjyjphsiajyinjohsjphsjnihjyihjpoeihkohsjzkpihotiyhsjnjlkpjtjyioehdydydydydydyimjyjlhehsieiejpihjkjkksdreeeheyidechsieeciaeeemeseciadyeyeneceheeiyeteoehemiaemhseyeheciheyehetieiaiaieeniaiyjnjlktjtihjphehsieiejpihjkjkksdreeehemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyisjykkjohgdtfpvs",
+        "ur:nabox-signing/3-5/lpaxahcfaaqzcygltyzmhkhkaddwihhekpjpjzksdpjykkjoihdmiojljliojzihhsjoinjkdmiajljndljojpjljyjliajljzdmghjphsjtjkiyihjpfxjljtjyjphsiajyinjyinjnihjkjyhsjnjojnehemesenememeeeedydydydydyimihksjoinjphsjyinjljtjnehemesenememeceodydydydydyjtjpihiyheidjzjliajeheishsjkisjodyehdyeydyeodyeedyecdyendyemdyetjljpihiyheidjzjliajeheidkkjyihjkiehsidiaieimjphsktfyhsjyhsfdihkskkadbkdyhsdyeyhsidiaieeyeydyetdyehdyeydyeodyeedyecdyendyemdyeteedyhsdyesemesieiaehhseceoeeechsenemdyetdyeheheyeneodyhseyieemeeemesemdyeneceyihenemeniyeniyenemeniaenecenehemdyenesemeoeyiheneoeniyenieeyiyemdyemeyeniyemeeeniyeneoeniyeniaeyiheceeemeyenehenihemeoenenenecemeykbgdldtl",
+        "ur:nabox-signing/4-5/lpaaahcfaaqzcygltyzmhkhkaddweeeoeniyenihemeeemeyeneheneoemeeeheyeoeydyhseheceeehemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyeheyeheceeeheyidechsieeciaeeemeseciadyeyeneceheeiyeteoehemiaemhseyeheciheyehetieiaiaieeniaiyehetiadyeteeeoieemdyetdyhsdyiheniadyhseceoeejtidhsjtiektiniejyisgdjpiniaihieehdydydyjyhsiaiajlkpjtjyfpiajyinkohsjyinjljtfgihihhsdyjojyjphsjtjkhsiajyinjljtfxjlkpjtjyadiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeceeidesdyihdydyhsihemieieenemiyeeiahsieididetiaiyeseniyecemeseyesetieeoetetemeeideydyeyenhsemesideseyidecetihdyieeyiaeolornuygy",
+        "ur:nabox-signing/5-5/lpahahcfaaqzcygltyzmhkfyeneyeyeyskrdzerk"
+      ]
+    },
+    "result": {
+      "json": {
+        "version": 1,
+        "kind": "transactionResult",
+        "network": {
+          "chain": "TRON",
+          "name": "TRON",
+          "family": "tron",
+          "networkId": "tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+          "nativeSymbol": "TRX",
+          "decimals": 6
+        },
+        "sender": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+        "scheme": "tron-transaction",
+        "createdAt": "1796774400000",
+        "payload": {
+          "transactionCount": 1,
+          "transactions": [
+            {
+              "rawData": {
+                "ref_block_bytes": "abcd",
+                "ref_block_hash": "0102030405060708",
+                "expiration": "1796775300000",
+                "timestamp": "1796774400000",
+                "contract": [
+                  {
+                    "type": "TransferContract",
+                    "parameter": {
+                      "type_url": "type.googleapis.com/protocol.TransferContract",
+                      "value": {
+                        "owner_address": "417e5f4552091a69125d5dfcb7b8c2659029395bdf",
+                        "to_address": "412b5ad5c4795c026514f8317c7a215e218dccd6cf",
+                        "amount": "1000000"
+                      }
+                    }
+                  }
+                ]
+              },
+              "rawDataHex": "0a02abcd2208010203040506070840a0979dc1a5345a67080112630a2d747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e5472616e73666572436f6e747261637412320a15417e5f4552091a69125d5dfcb7b8c2659029395bdf1215412b5ad5c4795c026514f8317c7a215e218dccd6cf18c0843d7080a0e6c0a534",
+              "bandwidthPrice": "1000",
+              "accountActivationFee": "0",
+              "signature": [
+                "5227842c2ff7ffb408f1684818c16d154d45df285a1ee8d3d3c78e032c961af02f0b2ad961a66bfb1ea4d8cc224afb4a0da6a14f7ad80e6cec837483b3e6941c00"
+              ],
+              "transactionHash": "4b18143dbf153b0ce538be17ffeaf7b0cdf29620d90b78a362cad5dcc046b554"
+            }
+          ]
+        },
+        "requestId": "54b90e00ae7dd67f4cadbb8cf96f579298d38874b2026a79b92b58e0d2c36222",
+        "id": "f4540a4d0da8d247b3c8ee613985fe65ae26b953bea7ab612246259d86b25f8f",
+        "digest": "f4540a4d0da8d247b3c8ee613985fe65ae26b953bea7ab612246259d86b25f8f"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"f4540a4d0da8d247b3c8ee613985fe65ae26b953bea7ab612246259d86b25f8f\",\"id\":\"f4540a4d0da8d247b3c8ee613985fe65ae26b953bea7ab612246259d86b25f8f\",\"kind\":\"transactionResult\",\"network\":{\"chain\":\"TRON\",\"decimals\":6,\"family\":\"tron\",\"name\":\"TRON\",\"nativeSymbol\":\"TRX\",\"networkId\":\"tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc\"},\"payload\":{\"transactionCount\":1,\"transactions\":[{\"accountActivationFee\":\"0\",\"bandwidthPrice\":\"1000\",\"rawData\":{\"contract\":[{\"parameter\":{\"type_url\":\"type.googleapis.com/protocol.TransferContract\",\"value\":{\"amount\":\"1000000\",\"owner_address\":\"417e5f4552091a69125d5dfcb7b8c2659029395bdf\",\"to_address\":\"412b5ad5c4795c026514f8317c7a215e218dccd6cf\"}},\"type\":\"TransferContract\"}],\"expiration\":\"1796775300000\",\"ref_block_bytes\":\"abcd\",\"ref_block_hash\":\"0102030405060708\",\"timestamp\":\"1796774400000\"},\"rawDataHex\":\"0a02abcd2208010203040506070840a0979dc1a5345a67080112630a2d747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e5472616e73666572436f6e747261637412320a15417e5f4552091a69125d5dfcb7b8c2659029395bdf1215412b5ad5c4795c026514f8317c7a215e218dccd6cf18c0843d7080a0e6c0a534\",\"signature\":[\"5227842c2ff7ffb408f1684818c16d154d45df285a1ee8d3d3c78e032c961af02f0b2ad961a66bfb1ea4d8cc224afb4a0da6a14f7ad80e6cec837483b3e6941c00\"],\"transactionHash\":\"4b18143dbf153b0ce538be17ffeaf7b0cdf29620d90b78a362cad5dcc046b554\"}]},\"requestId\":\"54b90e00ae7dd67f4cadbb8cf96f579298d38874b2026a79b92b58e0d2c36222\",\"scheme\":\"tron-transaction\",\"sender\":\"TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC\",\"version\":1}",
+      "cborHex": "aa626964784066343534306134643064613864323437623363386565363133393835666536356165323662393533626561376162363132323436323539643836623235663866646b696e64717472616e73616374696f6e526573756c746664696765737478406634353430613464306461386432343762336338656536313339383566653635616532366239353362656137616236313232343632353964383662323566386666736368656d657074726f6e2d7472616e73616374696f6e6673656e6465727822544d5651476d31714151595664657443654752526b54575959724c5875484b324843676e6574776f726ba6646e616d656454524f4e65636861696e6454524f4e6666616d696c796474726f6e68646563696d616c7306696e6574776f726b4964784574726f6e3a303030303030303030303030303030303165626638383530386130333836356337316434353265323566346435313139343139366131643232623636353364636c6e617469766553796d626f6c63545258677061796c6f6164a26c7472616e73616374696f6e7381a66772617744617461a568636f6e747261637481a26474797065705472616e73666572436f6e747261637469706172616d65746572a26576616c7565a366616d6f756e7467313030303030306a746f5f61646472657373782a3431326235616435633437393563303236353134663833313763376132313565323138646363643663666d6f776e65725f61646472657373782a34313765356634353532303931613639313235643564666362376238633236353930323933393562646668747970655f75726c782d747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e5472616e73666572436f6e74726163746974696d657374616d706d313739363737343430303030306a65787069726174696f6e6d313739363737353330303030306e7265665f626c6f636b5f6861736870303130323033303430353036303730386f7265665f626c6f636b5f62797465736461626364697369676e6174757265817882353232373834326332666637666662343038663136383438313863313664313534643435646632383561316565386433643363373865303332633936316166303266306232616439363161363662666231656134643863633232346166623461306461366131346637616438306536636563383337343833623365363934316330306a7261774461746148657879010a30613032616263643232303830313032303330343035303630373038343061303937396463316135333435613637303830313132363330613264373437393730363532653637366636663637366336353631373036393733326536333666366432663730373236663734366636333666366332653534373236313665373336363635373234333666366537343732363136333734313233323061313534313765356634353532303931613639313235643564666362376238633236353930323933393562646631323135343132623561643563343739356330323635313466383331376337613231356532313864636364366366313863303834336437303830613065366330613533346e62616e647769647468507269636564313030306f7472616e73616374696f6e48617368784034623138313433646266313533623063653533386265313766666561663762306364663239363230643930623738613336326361643564636330343662353534746163636f756e7441637469766174696f6e4665656130707472616e73616374696f6e436f756e74016776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784035346239306530306165376464363766346361646262386366393666353739323938643338383734623230323661373962393262353865306432633336323232",
+      "cborByteLength": 1428,
+      "urFrames": [
+        "ur:nabox-signing/1-5/lpadahcfahmwcyaehpmddyhkaddwpkidinieksfziyeeeceedyhseeiedyiehsetieeyeeemideoiaetihiheneheoeseteciyihenechsiheyenideseceoidihhsemhsideneheyeyeeeneyecesieetenideyeciyetiyiejeinjtiejsjyjphsjtjkhsiajyinjljtgmihjkkpjzjyiyieinioihjkjyksfziyeeeceedyhseeiedyiehsetieeyeeemideoiaetihiheneheoeseteciyihenechsiheyenideseceoidihhsemhsideneheyeyeeeneyecesieetenideyeciyetiyiyjkiaisihjnihjojyjpjljtdpjyjphsjtjkhsiajyinjljtiyjkihjtieihjpkscpghgthfgyfljnehjsfpgyhkhfieihjyfxihflgmgmjeghhghkhkjpgshdkpfdgreyfdfxiojtihjyktjljpjeoliejthsjnihieghgmgwglihiaishsinjtieghgmgwgliyiyhsjninjzkkiejyjpjljtisieihiainjnhsjzjkaminjtihjyktjljpjegaieksfejyjpjldmpffzzm",
+        "ur:nabox-signing/2-5/lpaoahcfahmwcyaehpmddyhkaddwjtftdydydydydydydydydydydydydydydydyehihidiyetetecdyethsdyeoeteneciaemehieeeeceyiheyeciyeeieeceheheseeehesenhsehieeyeyideneneceoieiajzjthsjyinkoihgukkjnidjljziaghgmhdiojohskkjzjlhsieoejzjyjphsjtjkhsiajyinjljtjklyoliojphsktfyhsjyhsonisiajljtjyjphsiajylyoeiejykkjoihjoghjphsjtjkiyihjpfxjljtjyjphsiajyinjohsjphsjnihjyihjpoeihkohsjzkpihotiyhsjnjlkpjtjyioehdydydydydydyimjyjlhehsieiejpihjkjkksdreeeheyidechsieeciaeeemeseciadyeyeneceheeiyeteoehemiaemhseyeheciheyehetieiaiaieeniaiyjnjlktjtihjphehsieiejpihjkjkksdreeehemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyisjykkjoihcwotdlsp",
+        "ur:nabox-signing/3-5/lpaxahcfahmwcyaehpmddyhkaddwhekpjpjzksdpjykkjoihdmiojljliojzihhsjoinjkdmiajljndljojpjljyjliajljzdmghjphsjtjkiyihjpfxjljtjyjphsiajyinjyinjnihjkjyhsjnjojnehemesenememeeeedydydydydyimihksjoinjphsjyinjljtjnehemesenememeceodydydydydyjtjpihiyheidjzjliajeheishsjkisjodyehdyeydyeodyeedyecdyendyemdyetjljpihiyheidjzjliajeheidkkjyihjkiehsidiaieinjkiniojthsjykpjpihlykslfeceyeyemeteeeyiaeyiyiyemiyiyideedyetiyeheneteeetehetiaehenieeheceeieeeecieiyeyetechsehihihetieeoieeoiaemetihdyeoeyiaesenehhsiydyeyiydyideyhsieesenehhsenenidiyidehihhseeieetiaiaeyeyeehsiyideehsdyiehsenhseheeiyemhsieetdyiheniaihiaeteoemeeeteoideoiheneseeehiadydyimjphsktmdproton",
+        "ur:nabox-signing/4-5/lpaaahcfahmwcyaehpmddyhkaddwfyhsjyhsfdihkskkadbkdyhsdyeyhsidiaieeyeydyetdyehdyeydyeodyeedyecdyendyemdyeteedyhsdyesemesieiaehhseceoeeechsenemdyetdyeheheyeneodyhseyieemeeemesemdyeneceyihenemeniyeniyenemeniaenecenehemdyenesemeoeyiheneoeniyenieeyiyemdyemeyeniyemeeeniyeneoeniyeniaeyiheceeemeyenehenihemeoenenenecemeyeeeoeniyenihemeeemeyeneheneoemeeeheyeoeydyhseheceeehemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyeheyeheceeeheyidechsieeciaeeemeseciadyeyeneceheeiyeteoehemiaemhseyeheciheyehetieiaiaieeniaiyehetiadyeteeeoieemdyetdyhsdyiheniadyhseceoeejtidhsjtiektiniejyisgdjpiniaihieehdydydyjljyjphsssgohdlg",
+        "ur:nabox-signing/5-5/lpahahcfahmwcyaehpmddyhdvejtjkhsiajyinjljtfdhsjkisksfzeeideheteheeeoieidiyeheceoiddyiaiheceoetidihehemiyiyihhsiyemiddyiaieiyeyeseneydyieesdyidemethseoeneyiahsieecieiaiadyeeenidececeejyhsiaiajlkpjtjyfpiajyinkohsjyinjljtfgihihhsdyjojyjphsjtjkhsiajyinjljtfxjlkpjtjyadiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeceeidesdyihdydyhsihemieieenemiyeeiahsieididetiaiyeseniyecemeseyesetieeoetetemeeideydyeyenhsemesideseyidecetihdyieeyiaeoeneyeyeylfhgaygr"
+      ]
+    }
+  },
+  "tronV2Message": {
+    "request": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "TRON",
+          "name": "TRON",
+          "family": "tron",
+          "networkId": "tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+          "nativeSymbol": "TRX",
+          "decimals": 6
+        },
+        "sender": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+        "scheme": "tron-v2",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "Hello TRON v2"
+        },
+        "requestId": "66e181eac6999b4f2b403e021569bef62295b602779e6bbaac8bcb0689dc0e1c",
+        "id": "9b7ee97ad05bd6b5715218bbcb875cb873a0738f8e9eadc6319f72c058c529b3",
+        "digest": "9b7ee97ad05bd6b5715218bbcb875cb873a0738f8e9eadc6319f72c058c529b3"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"9b7ee97ad05bd6b5715218bbcb875cb873a0738f8e9eadc6319f72c058c529b3\",\"id\":\"9b7ee97ad05bd6b5715218bbcb875cb873a0738f8e9eadc6319f72c058c529b3\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"TRON\",\"decimals\":6,\"family\":\"tron\",\"name\":\"TRON\",\"nativeSymbol\":\"TRX\",\"networkId\":\"tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc\"},\"payload\":{\"text\":\"Hello TRON v2\"},\"requestId\":\"66e181eac6999b4f2b403e021569bef62295b602779e6bbaac8bcb0689dc0e1c\",\"scheme\":\"tron-v2\",\"sender\":\"TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC\",\"version\":1}",
+      "cborHex": "aa626964784039623765653937616430356264366235373135323138626263623837356362383733613037333866386539656164633633313966373263303538633532396233646b696e646d6d657373616765526573756c746664696765737478403962376565393761643035626436623537313532313862626362383735636238373361303733386638653965616463363331396637326330353863353239623366736368656d656774726f6e2d76326673656e6465727822544d5651476d31714151595664657443654752526b54575959724c5875484b324843676e6574776f726ba6646e616d656454524f4e65636861696e6454524f4e6666616d696c796474726f6e68646563696d616c7306696e6574776f726b4964784574726f6e3a303030303030303030303030303030303165626638383530386130333836356337316434353265323566346435313139343139366131643232623636353364636c6e617469766553796d626f6c63545258677061796c6f6164a164746578746d48656c6c6f2054524f4e2076326776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784036366531383165616336393939623466326234303365303231353639626566363232393562363032373739653662626161633862636230363839646330653163",
+      "cborByteLength": 507,
+      "urFrames": [
+        "ur:nabox-signing/1-2/lpadaocfadzocyqdjelykbhkaddwpkidinieksfzesidemihihesemhsiedyecidieenidecemeheceyehetididiaidetemeciaidetemeohsdyemeoetiyetihesihhsieiaeneoehesiyemeyiadyecetiaeceyesideoiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzesidemihihesemhsiedyecidieenidecemeheceyehetididiaidetemeciaidetemeohsdyemeoetiyetihesihhsieiaeneoehesiyemeyiadyecetiaeceyesideoiyjkiaisihjnihiojyjpjljtdpkoeyiyjkihjtieihjpkscpghgthfgyfljnehjsfpgyhkhfieihjyfxihflgmgmjeghhghkhkjpgshdkpfdgreyfdfxiojtihjyktjljpjeoliejthsjnihieghgmgwglihiaishsinjtieghgmgwgliyiyhsjninjzkkiejyjpjljtisieihiainjnhsjzjkaminjtihjyktjljpjegaieksfejyjpjljtftdydydydydydydydydydydyaodkhyny",
+        "ur:nabox-signing/2-2/lpaoaocfadzocyqdjelykbhdtkdydydydydyehihidiyetetecdyethsdyeoeteneciaemehieeeeceyiheyeciyeeieeceheheseeehesenhsehieeyeyideneneceoieiajzjthsjyinkoihgukkjnidjljziaghgmhdiojohskkjzjlhsieoyiejyihksjyjnfdihjzjzjlcxghgmgwglcxkoeyiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzenenihehetehihhsiaenesesesideeiyeyideedyeoihdyeyehecenesidihiyeneyeyesecidendyeyememesihenididhshsiaetidiaiddyenetesieiadyihehiaingdsgkn"
+      ]
+    },
+    "result": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "TRON",
+          "name": "TRON",
+          "family": "tron",
+          "networkId": "tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+          "nativeSymbol": "TRX",
+          "decimals": 6
+        },
+        "sender": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+        "scheme": "tron-v2",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "Hello TRON v2",
+          "signature": "0x37af6328814315af20f656c53fd27fb92822d8676e51d7bfb79be5cbf9a57bfd1715e55adb2bd1c56df2de34dee5bcaebd98cdb562aa39f2a56370cd2d61d2a61b",
+          "messageDigest": "0x76bc6992b8aecd6c815f33a448f0345830477bd7b6fa80d6843a6b3fa76fe742"
+        },
+        "requestId": "66e181eac6999b4f2b403e021569bef62295b602779e6bbaac8bcb0689dc0e1c",
+        "id": "309f343f7f7e8d281d633f04391e7236ad1000c03128282a19024c3e8024d756",
+        "digest": "309f343f7f7e8d281d633f04391e7236ad1000c03128282a19024c3e8024d756"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"309f343f7f7e8d281d633f04391e7236ad1000c03128282a19024c3e8024d756\",\"id\":\"309f343f7f7e8d281d633f04391e7236ad1000c03128282a19024c3e8024d756\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"TRON\",\"decimals\":6,\"family\":\"tron\",\"name\":\"TRON\",\"nativeSymbol\":\"TRX\",\"networkId\":\"tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc\"},\"payload\":{\"messageDigest\":\"0x76bc6992b8aecd6c815f33a448f0345830477bd7b6fa80d6843a6b3fa76fe742\",\"signature\":\"0x37af6328814315af20f656c53fd27fb92822d8676e51d7bfb79be5cbf9a57bfd1715e55adb2bd1c56df2de34dee5bcaebd98cdb562aa39f2a56370cd2d61d2a61b\",\"text\":\"Hello TRON v2\"},\"requestId\":\"66e181eac6999b4f2b403e021569bef62295b602779e6bbaac8bcb0689dc0e1c\",\"scheme\":\"tron-v2\",\"sender\":\"TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC\",\"version\":1}",
+      "cborHex": "aa626964784033303966333433663766376538643238316436333366303433393165373233366164313030306330333132383238326131393032346333653830323464373536646b696e646d6d657373616765526573756c746664696765737478403330396633343366376637653864323831643633336630343339316537323336616431303030633033313238323832613139303234633365383032346437353666736368656d656774726f6e2d76326673656e6465727822544d5651476d31714151595664657443654752526b54575959724c5875484b324843676e6574776f726ba6646e616d656454524f4e65636861696e6454524f4e6666616d696c796474726f6e68646563696d616c7306696e6574776f726b4964784574726f6e3a303030303030303030303030303030303165626638383530386130333836356337316434353265323566346435313139343139366131643232623636353364636c6e617469766553796d626f6c63545258677061796c6f6164a364746578746d48656c6c6f2054524f4e207632697369676e617475726578843078333761663633323838313433313561663230663635366335336664323766623932383232643836373665353164376266623739626535636266396135376266643137313565353561646232626431633536646632646533346465653562636165626439386364623536326161333966326135363337306364326436316432613631626d6d65737361676544696765737478423078373662633639393262386165636436633831356633336134343866303334353833303437376264376236666138306436383433613662336661373666653734326776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784036366531383165616336393939623466326234303365303231353639626566363232393562363032373739653662626161633862636230363839646330653163",
+      "cborByteLength": 733,
+      "urFrames": [
+        "ur:nabox-signing/1-3/lpadaxcfaoutcypsetcwhkhkaddwpkidinieksfzeodyesiyeoeeeoiyemiyemihetieeyetehieeneoeoiydyeeeoesehihemeyeoenhsieehdydydyiadyeoeheyeteyeteyhsehesdyeyeeiaeoihetdyeyeeieemeceniejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzeodyesiyeoeeeoiyemiyemihetieeyetehieeneoeoiydyeeeoesehihemeyeoenhsieehdydydyiadyeoeheyeteyeteyhsehesdyeyeeiaeoihetdyeyeeieemeceniyjkiaisihjnihiojyjpjljtdpkoeyiyjkihjtieihjpkscpghgthfgyfljnehjsfpgyhkhfieihjyfxihflgmgmjeghhghkhkjpgshdkpfdgreyfdfxiojtihjyktjljpjeoliejthsjnihieghgmgwglihiaishsinjtieghgmgwgliyiyhsjninjzkkiejyjpjljtisieihiainjnhsjzjkaminjtihjyktjljpjegaieksfejyjpjljtftdydydydydydydydydydydynnlrdtjs",
+        "ur:nabox-signing/2-3/lpaoaxcfaoutcypsetcwhkhkaddwdydydydydyehihidiyetetecdyethsdyeoeteneciaemehieeeeceyiheyeciyeeieeceheheseeehesenhsehieeyeyideneneceoieiajzjthsjyinkoihgukkjnidjljziaghgmhdiojohskkjzjlhsieotiejyihksjyjnfdihjzjzjlcxghgmgwglcxkoeyinjkiniojthsjykpjpihkslrdykseoemhsiyeneoeyeteteheeeoehechsiyeydyiyeneceniaeceoiyieeyemiyideseyeteyeyieetenemenihecehieemidiyidemesidiheciaidiyeshsecemidiyieehemehecihecechsieideyidieehiaecenieiyeyieiheoeeieihihecidiahsihidieesetiaieideceneyhshseoesiyeyhseceneoemdyiaieeyieenehieeyhsenehidjnjnihjkjkhsioihfyinioihjkjyksfwdyksemenidiaeneseseyidethsihiaieeniaeteheciyeoeohseeeeetiydyeoeeeceteodyeeememidieemesonbgqd",
+        "ur:nabox-signing/3-3/lpaxaxcfaoutcypsetcwhkhdlpideniyhsetdyieeneteeeohsenideoiyhsemeniyihemeeeyiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzenenihehetehihhsiaenesesesideeiyeyideedyeoihdyeyehecenesidihiyeneyeyesecidendyeyememesihenididhshsiaetidiaiddyenetesieiadyihehialgplkbld"
+      ]
+    }
+  },
+  "tronV2HexMessage": {
+    "request": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "TRON",
+          "name": "TRON",
+          "family": "tron",
+          "networkId": "tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+          "nativeSymbol": "TRX",
+          "decimals": 6
+        },
+        "sender": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+        "scheme": "tron-v2-hex",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "0xdeadbeef"
+        },
+        "requestId": "5e5ffd65b4bb586ea8d1b19e1a34fa7dffa66f08850a5f3e7ca219274d00db9a",
+        "id": "bcb9143ac566655c13ecadfafe98d644c5e673ade280e766ac1095168d6e46d9",
+        "digest": "bcb9143ac566655c13ecadfafe98d644c5e673ade280e766ac1095168d6e46d9"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"bcb9143ac566655c13ecadfafe98d644c5e673ade280e766ac1095168d6e46d9\",\"id\":\"bcb9143ac566655c13ecadfafe98d644c5e673ade280e766ac1095168d6e46d9\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"TRON\",\"decimals\":6,\"family\":\"tron\",\"name\":\"TRON\",\"nativeSymbol\":\"TRX\",\"networkId\":\"tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc\"},\"payload\":{\"text\":\"0xdeadbeef\"},\"requestId\":\"5e5ffd65b4bb586ea8d1b19e1a34fa7dffa66f08850a5f3e7ca219274d00db9a\",\"scheme\":\"tron-v2-hex\",\"sender\":\"TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC\",\"version\":1}",
+      "cborHex": "aa626964784062636239313433616335363636353563313365636164666166653938643634346335653637336164653238306537363661633130393531363864366534366439646b696e646d6d657373616765526573756c746664696765737478406263623931343361633536363635356331336563616466616665393864363434633565363733616465323830653736366163313039353136386436653436643966736368656d656b74726f6e2d76322d6865786673656e6465727822544d5651476d31714151595664657443654752526b54575959724c5875484b324843676e6574776f726ba6646e616d656454524f4e65636861696e6454524f4e6666616d696c796474726f6e68646563696d616c7306696e6574776f726b4964784574726f6e3a303030303030303030303030303030303165626638383530386130333836356337316434353265323566346435313139343139366131643232623636353364636c6e617469766553796d626f6c63545258677061796c6f6164a164746578746a307864656164626565666776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784035653566666436356234626235383665613864316231396531613334666137646666613636663038383530613566336537636132313932373464303064623961",
+      "cborByteLength": 508,
+      "urFrames": [
+        "ur:nabox-signing/1-2/lpadaocfadztcyjyvlbnckhkaddwpkidinieksfzidiaideseheeeohsiaecenenenececiaeheoihiahsieiyhsiyihesetieeneeeeiaecihenemeohsieiheyetdyihemenenhsiaehdyesecehenetieeniheeenieesiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzidiaideseheeeohsiaecenenenececiaeheoihiahsieiyhsiyihesetieeneeeeiaecihenemeohsieiheyetdyihemenenhsiaehdyesecehenetieeniheeenieesiyjkiaisihjnihjejyjpjljtdpkoeydpisihksiyjkihjtieihjpkscpghgthfgyfljnehjsfpgyhkhfieihjyfxihflgmgmjeghhghkhkjpgshdkpfdgreyfdfxiojtihjyktjljpjeoliejthsjnihieghgmgwglihiaishsinjtieghgmgwgliyiyhsjninjzkkiejyjpjljtisieihiainjnhsjzjkaminjtihjyktjljpjegaieksfejyjpjljtftdydydydydydydyyafyntpm",
+        "ur:nabox-signing/2-2/lpaoaocfadztcyjyvlbnckhdtidydydydydydydydydyehihidiyetetecdyethsdyeoeteneciaemehieeeeceyiheyeciyeeieeceheheseeehesenhsehieeyeyideneneceoieiajzjthsjyinkoihgukkjnidjljziaghgmhdiojohskkjzjlhsieoyiejyihksjyimdyksieihhsieidihihiyiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeciheciyiyieenecideeididecetenihhsetieehidehesihehhseoeeiyhsemieiyiyhseneniydyetetecdyhseciyeoihemiahseyeheseyemeeiedydyieideshsgekponss"
+      ]
+    },
+    "result": {
+      "json": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "TRON",
+          "name": "TRON",
+          "family": "tron",
+          "networkId": "tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc",
+          "nativeSymbol": "TRX",
+          "decimals": 6
+        },
+        "sender": "TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC",
+        "scheme": "tron-v2-hex",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "0xdeadbeef",
+          "signature": "0xaa57ed57b209808912c156530f9d287aa17d2331483e8862fefaff745a1ad842727ea7944be314bc179343ec50430a82b33cde428d4f451b5fbd2e03aae493e51c",
+          "messageDigest": "0x4bd3e266403d9d165b171c63d954f5b65f64ff223688406cb94979212569d12d"
+        },
+        "requestId": "5e5ffd65b4bb586ea8d1b19e1a34fa7dffa66f08850a5f3e7ca219274d00db9a",
+        "id": "aa7f4af3623f161b524e22cff72affc9c32d49ec2cae5ba8f3001c9c9f5048de",
+        "digest": "aa7f4af3623f161b524e22cff72affc9c32d49ec2cae5ba8f3001c9c9f5048de"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"aa7f4af3623f161b524e22cff72affc9c32d49ec2cae5ba8f3001c9c9f5048de\",\"id\":\"aa7f4af3623f161b524e22cff72affc9c32d49ec2cae5ba8f3001c9c9f5048de\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"TRON\",\"decimals\":6,\"family\":\"tron\",\"name\":\"TRON\",\"nativeSymbol\":\"TRX\",\"networkId\":\"tron:00000000000000001ebf88508a03865c71d452e25f4d51194196a1d22b6653dc\"},\"payload\":{\"messageDigest\":\"0x4bd3e266403d9d165b171c63d954f5b65f64ff223688406cb94979212569d12d\",\"signature\":\"0xaa57ed57b209808912c156530f9d287aa17d2331483e8862fefaff745a1ad842727ea7944be314bc179343ec50430a82b33cde428d4f451b5fbd2e03aae493e51c\",\"text\":\"0xdeadbeef\"},\"requestId\":\"5e5ffd65b4bb586ea8d1b19e1a34fa7dffa66f08850a5f3e7ca219274d00db9a\",\"scheme\":\"tron-v2-hex\",\"sender\":\"TMVQGm1qAQYVdetCeGRRkTWYYrLXuHK2HC\",\"version\":1}",
+      "cborHex": "aa626964784061613766346166333632336631363162353234653232636666373261666663396333326434396563326361653562613866333030316339633966353034386465646b696e646d6d657373616765526573756c746664696765737478406161376634616633363233663136316235323465323263666637326166666339633332643439656332636165356261386633303031633963396635303438646566736368656d656b74726f6e2d76322d6865786673656e6465727822544d5651476d31714151595664657443654752526b54575959724c5875484b324843676e6574776f726ba6646e616d656454524f4e65636861696e6454524f4e6666616d696c796474726f6e68646563696d616c7306696e6574776f726b4964784574726f6e3a303030303030303030303030303030303165626638383530386130333836356337316434353265323566346435313139343139366131643232623636353364636c6e617469766553796d626f6c63545258677061796c6f6164a364746578746a30786465616462656566697369676e617475726578843078616135376564353762323039383038393132633135363533306639643238376161313764323333313438336538383632666566616666373435613161643834323732376561373934346265333134626331373933343365633530343330613832623333636465343238643466343531623566626432653033616165343933653531636d6d65737361676544696765737478423078346264336532363634303364396431363562313731633633643935346635623635663634666632323336383834303663623934393739323132353639643132646776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784035653566666436356234626235383665613864316231396531613334666137646666613636663038383530613566336537636132313932373464303064623961",
+      "cborByteLength": 734,
+      "urFrames": [
+        "ur:nabox-signing/1-3/lpadaxcfaouecywkgojlhthkaddwpkidinieksfzhshsemiyeehsiyeoeneyeoiyehenehideceyeeiheyeyiaiyiyemeyhsiyiyiaesiaeoeyieeeesihiaeyiahsihecidhsetiyeodydyehiaesiaesiyecdyeeetieihiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzhshsemiyeehsiyeoeneyeoiyehenehideceyeeiheyeyiaiyiyemeyhsiyiyiaesiaeoeyieeeesihiaeyiahsihecidhsetiyeodydyehiaesiaesiyecdyeeetieihiyjkiaisihjnihjejyjpjljtdpkoeydpisihksiyjkihjtieihjpkscpghgthfgyfljnehjsfpgyhkhfieihjyfxihflgmgmjeghhghkhkjpgshdkpfdgreyfdfxiojtihjyktjljpjeoliejthsjnihieghgmgwglihiaishsinjtieghgmgwgliyiyhsjninjzkkiejyjpjljtisieihiainjnhsjzjkaminjtihjyktjljpjegaieksfejyjpjljtftdydydydydydydylnhfspck",
+        "ur:nabox-signing/2-3/lpaoaxcfaouecywkgojlhthkaddwdydydydydydydydydyehihidiyetetecdyethsdyeoeteneciaemehieeeeceyiheyeciyeeieeceheheseeehesenhsehieeyeyideneneceoieiajzjthsjyinkoihgukkjnidjljziaghgmhdiojohskkjzjlhsieotiejyihksjyimdyksieihhsieidihihiyinjkiniojthsjykpjpihkslrdykshshsecemihieecemideydyesetdyeteseheyiaeheceneceodyiyesieeyetemhshsehemieeyeoeoeheeeteoiheteteneyiyihiyhsiyiyemeeechsehhsieeteeeyemeyemihhsemeseeeeidiheoeheeidiaehemeseoeeeoihiaecdyeeeodyhseteyideoeoiaieiheeeyetieeeiyeeecehideciyidieeyihdyeohshsiheeeseoihecehiajnjnihjkjkhsioihfyinioihjkjyksfwdykseeidieeoiheyeneneedyeoieesieehenecidehemehiaeneoieeseceeiyecideneciyeneeiyiyeyctfhnsbb",
+        "ur:nabox-signing/3-3/lpaxaxcfaouecywkgojlhthdlneyeoeneteteedyeniaideseeesemeseyeheyecenesieeheyieiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeciheciyiyieenecideeididecetenihhsetieehidehesihehhseoeeiyhsemieiyiyhseneniydyetetecdyhseciyeoihemiahseyeheseyemeeiedydyieideshshdpyjnte"
+      ]
+    }
+  }
+}

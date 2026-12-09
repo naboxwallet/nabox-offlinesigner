@@ -1,0 +1,37 @@
+{
+  "source": {
+    "bip341": "https://github.com/bitcoin/bips/blob/b34d9f751791d4feb22feff4f2ed00bcac83961b/bip-0341/wallet-test-vectors.json (scriptPubKey[0], the only vector without a script tree)",
+    "bip86": "https://github.com/bitcoin/bips/blob/master/bip-0086.mediawiki (Test vectors, no script tree)",
+    "note": "Key-path-only tweaks used by NOSP-1 for Taproot addresses: output_key = internal_key + HashTapTweak(internal_key)G."
+  },
+  "vectors": [
+    {
+      "name": "BIP341 scriptPubKey[0]",
+      "internalKey": "d6889cb081036e0faefa3a35157ad71086b123b2b144b649798b494c300a961d",
+      "outputKey": "53a1f6e454df1aa2776a2814a721372d6258050de330b3c6d10ee8f4e0dda343",
+      "scriptPubKey": "512053a1f6e454df1aa2776a2814a721372d6258050de330b3c6d10ee8f4e0dda343",
+      "address": "bc1p2wsldez5mud2yam29q22wgfh9439spgduvct83k3pm50fcxa5dps59h4z5"
+    },
+    {
+      "name": "BIP86 vector 1",
+      "internalKey": "cc8a4bc64d897bddc5fbc2f670f7a8ba0b386779106cf1223c6fc5d7cd6fc115",
+      "outputKey": "a60869f0dbcf1dc659c9cecbaf8050135ea9e8cdc487053f1dc6880949dc684c",
+      "scriptPubKey": "5120a60869f0dbcf1dc659c9cecbaf8050135ea9e8cdc487053f1dc6880949dc684c",
+      "address": "bc1p5cyxnuxmeuwuvkwfem96lqzszd02n6xdcjrs20cac6yqjjwudpxqkedrcr"
+    },
+    {
+      "name": "BIP86 vector 2",
+      "internalKey": "83dfe85a3151d2517290da461fe2815591ef69f2b18a2ce63f01697a8b313145",
+      "outputKey": "a82f29944d65b86ae6b5e5cc75e294ead6c59391a1edc5e016e3498c67fc7bbb",
+      "scriptPubKey": "5120a82f29944d65b86ae6b5e5cc75e294ead6c59391a1edc5e016e3498c67fc7bbb",
+      "address": "bc1p4qhjn9zdvkux4e44uhx8tc55attvtyu358kutcqkudyccelu0was9fqzwh"
+    },
+    {
+      "name": "BIP86 vector 3",
+      "internalKey": "399f1b2f4393f29a18c937859c5dd8a77350103157eb880f02e8c08214277cef",
+      "outputKey": "882d74e5d0572d5a816cef0041a96b6c1de832f6f9676d9605c44d5e9a97d3dc",
+      "scriptPubKey": "5120882d74e5d0572d5a816cef0041a96b6c1de832f6f9676d9605c44d5e9a97d3dc",
+      "address": "bc1p3qkhfews2uk44qtvauqyr2ttdsw7svhkl9nkm9s9c3x4ax5h60wqwruhk7"
+    }
+  ]
+}

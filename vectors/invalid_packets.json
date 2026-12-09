@@ -1,0 +1,289 @@
+{
+  "protocol": "NOSP-1",
+  "invalidJsonPackets": [
+    {
+      "name": "tampered_payload_digest_mismatch",
+      "reason": "Payload modified without updating digest.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "tampered"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "f4264b59dee0c491a8ab60ffbe1af4439d7ea9b454cd9416322f39beb4ce8bc3",
+        "digest": "f4264b59dee0c491a8ab60ffbe1af4439d7ea9b454cd9416322f39beb4ce8bc3"
+      }
+    },
+    {
+      "name": "network_rpc_url_injection",
+      "reason": "network object MUST NOT contain rpcUrl.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18,
+          "rpcUrl": "https://attacker.invalid"
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "hello"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "28a1419cb5b8a83a13350ec498493a4a00ea94480e401139acf73cd4d64140f1",
+        "digest": "28a1419cb5b8a83a13350ec498493a4a00ea94480e401139acf73cd4d64140f1"
+      }
+    },
+    {
+      "name": "prototype_pollution_proto_key",
+      "reason": "Map key \"__proto__\" MUST be rejected.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "hello",
+          "__proto__": "polluted"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "4738246caef72a4a0f6be47af90147ca7695721ddebef2c8c7dc4b9190ba9d62",
+        "digest": "4738246caef72a4a0f6be47af90147ca7695721ddebef2c8c7dc4b9190ba9d62"
+      }
+    },
+    {
+      "name": "prototype_pollution_constructor_key",
+      "reason": "Map key \"constructor\" MUST be rejected.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "hello",
+          "constructor": "polluted"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "5aaa01ed13ca9f581d315d7e45edc6dc3b7a775637b7a139be583df821c85b40",
+        "digest": "5aaa01ed13ca9f581d315d7e45edc6dc3b7a775637b7a139be583df821c85b40"
+      }
+    },
+    {
+      "name": "prototype_pollution_prototype_key",
+      "reason": "Map key \"prototype\" MUST be rejected.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "hello",
+          "prototype": "polluted"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "c062cd277df6b6465f9286a378bd89824f4733d58adacd58d9b5fe9800ab4705",
+        "digest": "c062cd277df6b6465f9286a378bd89824f4733d58adacd58d9b5fe9800ab4705"
+      }
+    },
+    {
+      "name": "noncanonical_createdAt_leading_zero",
+      "reason": "createdAt with leading zero MUST be rejected even with valid digest.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "01796774400000",
+        "payload": {
+          "text": "hello"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "0a1a7f9b6232cf02a811fc11e36aafd8c75471a9397ae333de591f9c85790ac1",
+        "digest": "0a1a7f9b6232cf02a811fc11e36aafd8c75471a9397ae333de591f9c85790ac1"
+      }
+    },
+    {
+      "name": "createdAt_exceeds_max",
+      "reason": "createdAt above 8640000000000000 MUST be rejected.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "8640000000000001",
+        "payload": {
+          "text": "hello"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "e7af85d15e50e465ca572e9c5bdd981d821d0e7636758931d73aabb4809e0800",
+        "digest": "e7af85d15e50e465ca572e9c5bdd981d821d0e7636758931d73aabb4809e0800"
+      }
+    },
+    {
+      "name": "unsafe_integer_above_2_53",
+      "reason": "Integers with |n| > 9007199254740991 MUST be rejected.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "hello",
+          "amount": 9007199254740992
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "2228b42564f43d22e6f5b5b9556b5037239b5c7fe2bb175b540d8da1e88b9155",
+        "digest": "2228b42564f43d22e6f5b5b9556b5037239b5c7fe2bb175b540d8da1e88b9155"
+      }
+    },
+    {
+      "name": "unsupported_version_2",
+      "reason": "Envelope version other than 1 MUST be rejected.",
+      "packet": {
+        "version": 2,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:1",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "hello"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "46f0beb77a32b21d8bc11344c409860ee5f134a9647d63b94e69ddef8cbfc498",
+        "digest": "46f0beb77a32b21d8bc11344c409860ee5f134a9647d63b94e69ddef8cbfc498"
+      }
+    },
+    {
+      "name": "invalid_evm_network_id",
+      "reason": "EVM networkId MUST match ^eip155:[1-9][0-9]{0,18}$.",
+      "packet": {
+        "version": 1,
+        "kind": "messageResult",
+        "network": {
+          "chain": "ETH",
+          "name": "Ethereum",
+          "family": "evm",
+          "networkId": "eip155:0",
+          "nativeSymbol": "ETH",
+          "decimals": 18
+        },
+        "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+        "scheme": "eip191",
+        "createdAt": "1796774400000",
+        "payload": {
+          "text": "hello"
+        },
+        "requestId": "5fc2bec1a18c8541e016493cac022f239a05e250123121447e28ceb2dcf860ba",
+        "id": "148f6998f17f34f6942ad2286ab4a69e1d94a2e5b4077914a7023b67c25da710",
+        "digest": "148f6998f17f34f6942ad2286ab4a69e1d94a2e5b4077914a7023b67c25da710"
+      }
+    }
+  ],
+  "invalidCborHex": [
+    {
+      "name": "trailing_zero_byte",
+      "reason": "Trailing bytes after root CBOR map MUST be rejected.",
+      "cborHex": "aa626964784066343236346235396465653063343931613861623630666662653161663434333964376561396234353463643934313633323266333962656234636538626333646b696e646d6d657373616765526573756c746664696765737478406634323634623539646565306334393161386162363066666265316166343433396437656139623435346364393431363332326633396265623463653862633366736368656d65666569703139316673656e646572782a307837653566343535323039316136393132356435646663623762386332363539303239333935626466676e6574776f726ba6646e616d6568457468657265756d65636861696e634554486666616d696c796365766d68646563696d616c7312696e6574776f726b4964686569703135353a316c6e617469766553796d626f6c63455448677061796c6f6164a164746578746568656c6c6f6776657273696f6e01696372656174656441746d313739363737343430303030306972657175657374496478403566633262656331613138633835343165303136343933636163303232663233396130356532353031323331323134343765323863656232646366383630626100"
+    },
+    {
+      "name": "indefinite_length_map",
+      "reason": "Indefinite-length CBOR map (0xbf ... 0xff) MUST be rejected.",
+      "cborHex": "bfff"
+    },
+    {
+      "name": "duplicate_cbor_map_key",
+      "reason": "Duplicate map key \"a\" in CBOR map MUST be rejected.",
+      "cborHex": "a2616101616102"
+    },
+    {
+      "name": "noncanonical_root_header",
+      "reason": "Indefinite header replacing canonical map header MUST be rejected.",
+      "cborHex": "bf626964784066343236346235396465653063343931613861623630666662653161663434333964376561396234353463643934313633323266333962656234636538626333646b696e646d6d657373616765526573756c746664696765737478406634323634623539646565306334393161386162363066666265316166343433396437656139623435346364393431363332326633396265623463653862633366736368656d65666569703139316673656e646572782a307837653566343535323039316136393132356435646663623762386332363539303239333935626466676e6574776f726ba6646e616d6568457468657265756d65636861696e634554486666616d696c796365766d68646563696d616c7312696e6574776f726b4964686569703135353a316c6e617469766553796d626f6c63455448677061796c6f6164a164746578746568656c6c6f6776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784035666332626563316131386338353431653031363439336361633032326632333961303565323530313233313231343437653238636562326463663836306261"
+    }
+  ],
+  "invalidUrFrames": [
+    {
+      "name": "corrupted_bytewords_crc32",
+      "reason": "Tampered trailing Bytewords CRC-32 pair MUST be rejected.",
+      "ur": "ur:nabox-signing/pkidinieksfziyeeeyeneeidecesieihihdyiaeeesehhsethsidendyiyiyidihehhsiyeeeeeoesieemihhsesideeeceeiaieeseeeheneoeyeyiyeoesidihideeiaihetidiaeoiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfziyeeeyeneeidecesieihihdyiaeeesehhsethsidendyiyiyidihehhsiyeeeeeoesieemihhsesideeeceeiaieeseeeheneoeyeyiyeoesidihideeiaihetidiaeoiyjkiaisihjnihiyihinjoehesehiyjkihjtieihjpksdrdyksemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyiojtihjyktjljpjeoliejthsjnihisfejyisihjpihkpjnihiaishsinjtiafeghfdiyiyhsjninjzkkiaihkojnisieihiainjnhsjzjkbginjtihjyktjljpjegaieisihinjoehececftehjzjthsjyinkoihgukkjnidjljziafeghfdiojohskkjzjlhsieoyiejyihksjyihisihjzjzjliokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeciyiaeyidihiaehhsehetiaeteceeehihdyeheneeeseoiahsiadyeyeyiyeyeoeshsdyeciheyecdyeheyeoeheyeheeeeemiheyetiaihideyieiaiyetendyidhseejpsaae"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nabox.io/schemas/nosp-1/tron-transaction.schema.json",
+  "title": "NOSP-1 TRON Transaction Payload (scheme: tron-transaction)",
+  "type": "object",
+  "required": ["transactions"],
+  "properties": {
+    "transactions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "$ref": "#/$defs/tronTransaction"
+      }
+    },
+    "transactionCount": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    }
+  },
+  "$defs": {
+    "decimalUint": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,77})$"
+    },
+    "tronTransaction": {
+      "type": "object",
+      "required": [
+        "rawData",
+        "rawDataHex",
+        "bandwidthPrice",
+        "accountActivationFee"
+      ],
+      "properties": {
+        "rawData": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ref_block_bytes",
+            "ref_block_hash",
+            "expiration",
+            "contract",
+            "timestamp"
+          ],
+          "properties": {
+            "ref_block_bytes": {
+              "type": "string",
+              "pattern": "^[0-9a-fA-F]{4}$"
+            },
+            "ref_block_num": { "$ref": "#/$defs/decimalUint" },
+            "ref_block_hash": {
+              "type": "string",
+              "pattern": "^[0-9a-fA-F]{16}$"
+            },
+            "expiration": { "$ref": "#/$defs/decimalUint" },
+            "timestamp": { "$ref": "#/$defs/decimalUint" },
+            "fee_limit": { "$ref": "#/$defs/decimalUint" },
+            "data": {
+              "type": "string",
+              "pattern": "^(?:[0-9a-fA-F]{2})*$",
+              "maxLength": 512
+            },
+            "contract": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["type", "parameter"],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": ["TransferContract", "TriggerSmartContract"]
+                  },
+                  "parameter": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["type_url", "value"],
+                    "properties": {
+                      "type_url": { "type": "string" },
+                      "value": { "type": "object" }
+                    }
+                  },
+                  "Permission_id": { "$ref": "#/$defs/decimalUint" },
+                  "permission_id": { "$ref": "#/$defs/decimalUint" }
+                }
+              }
+            }
+          }
+        },
+        "rawDataHex": {
+          "type": "string",
+          "pattern": "^(?:[0-9a-f]{2})+$"
+        },
+        "bandwidthPrice": { "$ref": "#/$defs/decimalUint" },
+        "accountActivationFee": { "$ref": "#/$defs/decimalUint" },
+        "signature": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{130}$"
+          },
+          "description": "Present only in transactionResult. 65-byte r||s||recoveryId (00 or 01)."
+        },
+        "transactionHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "SHA-256 of rawDataHex bytes. Present only in transactionResult."
+        }
+      }
+    }
+  }
+}

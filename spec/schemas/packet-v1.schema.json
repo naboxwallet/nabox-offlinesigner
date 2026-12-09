@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nabox.io/schemas/nosp-1/packet-v1.schema.json",
+  "title": "NOSP-1 Signing Packet Envelope",
+  "description": "Top-level version 1 wire envelope for Nabox Offline Signing Protocol (NOSP-1). Encoded as deterministic CBOR on the wire; digest and requestId are computed over canonical UTF-8 JSON.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "kind",
+    "network",
+    "sender",
+    "scheme",
+    "createdAt",
+    "payload",
+    "requestId",
+    "id",
+    "digest"
+  ],
+  "properties": {
+    "version": {
+      "const": 1,
+      "description": "Protocol envelope version. MUST be integer 1."
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "transactionRequest",
+        "transactionResult",
+        "messageResult",
+        "publicAccount",
+        "statusReport"
+      ]
+    },
+    "network": {
+      "$ref": "#/$defs/network"
+    },
+    "sender": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "description": "Public signing address accepted by the target chain profile."
+    },
+    "scheme": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "description": "Chain-defined transaction, message, or report scheme identifier."
+    },
+    "createdAt": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,15})$",
+      "description": "Canonical UTC Unix milliseconds as a base-10 string in range [0, 8640000000000000]. Inherited unchanged by results."
+    },
+    "payload": {
+      "type": "object",
+      "description": "Scheme-specific payload map. Maximum nesting depth from root is 20."
+    },
+    "requestId": {
+      "$ref": "#/$defs/sha256Hex",
+      "description": "SHA-256 of canonical JSON of {version, kind, network, sender, scheme, createdAt, payload} for new requests; inherited unchanged by results."
+    },
+    "id": {
+      "$ref": "#/$defs/sha256Hex",
+      "description": "Packet identifier. MUST equal digest."
+    },
+    "digest": {
+      "$ref": "#/$defs/sha256Hex",
+      "description": "SHA-256 of canonical JSON of envelope excluding id and digest."
+    }
+  },
+  "$defs": {
+    "sha256Hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "network": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "chain",
+        "name",
+        "family",
+        "networkId",
+        "nativeSymbol",
+        "decimals"
+      ],
+      "properties": {
+        "chain": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "family": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "networkId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "nativeSymbol": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "decimals": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 36
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "family": { "const": "evm" } } },
+          "then": {
+            "properties": {
+              "networkId": { "pattern": "^eip155:[1-9][0-9]{0,18}$" }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "family": { "const": "tron" } } },
+          "then": {
+            "properties": {
+              "networkId": { "pattern": "^tron:[0-9a-f]{64}$" }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "family": { "enum": ["btc", "ltc", "doge", "bch", "fch", "dash"] }
+            }
+          },
+          "then": {
+            "properties": {
+              "decimals": { "const": 8 },
+              "networkId": { "pattern": "^(btc|ltc|doge|bch|fch|dash):mainnet$" }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "family": { "const": "tbc" } } },
+          "then": {
+            "properties": {
+              "chain": { "const": "TBC" },
+              "networkId": { "const": "tbc:mainnet" },
+              "decimals": { "const": 6 }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "family": { "const": "nerve" } } },
+          "then": {
+            "properties": {
+              "chain": { "const": "NERVE" },
+              "networkId": { "const": "nerve:mainnet" },
+              "nativeSymbol": { "const": "NVT" },
+              "decimals": { "const": 8 }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

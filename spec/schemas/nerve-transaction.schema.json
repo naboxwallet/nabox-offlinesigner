@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nabox.io/schemas/nosp-1/nerve-transaction.schema.json",
+  "title": "NOSP-1 NERVE Transaction Payload (scheme: nerve-transaction)",
+  "type": "object",
+  "required": ["transactions"],
+  "properties": {
+    "transactions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["unsignedHex"],
+        "properties": {
+          "unsignedHex": {
+            "type": "string",
+            "pattern": "^(?:[0-9a-f]{2})+$",
+            "maxLength": 8192
+          },
+          "rawSigned": {
+            "type": "string",
+            "pattern": "^(?:[0-9a-f]{2})+$",
+            "maxLength": 16384,
+            "description": "Present only in transactionResult."
+          },
+          "transactionHash": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "double-SHA256(unsignedHex bytes). Present only in transactionResult."
+          }
+        }
+      }
+    },
+    "transactionCount": {
+      "const": 1
+    }
+  }
+}

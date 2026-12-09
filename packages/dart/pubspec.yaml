@@ -1,0 +1,31 @@
+name: nabox_offline_signer
+description: >-
+  Pure-Dart reference SDK for the Nabox Offline Signing Protocol (NOSP-1):
+  deterministic CBOR, UR animated QR & .nbsign handoff, multi-chain air-gapped
+  review/signing/verification (EVM, TRON, BTC/LTC/DOGE/BCH/FCH/TBC/DASH, NERVE,
+  BTC PSBT, Solana/Sui/Aptos messages), and optional online preparation & broadcast.
+version: 1.0.0
+repository: https://github.com/naboxwallet/nabox-offlinesigner
+issue_tracker: https://github.com/naboxwallet/nabox-offlinesigner/issues
+topics:
+  - crypto
+  - wallet
+  - offline-signing
+  - airgap
+  - blockchain
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  bitcoin_base: ^6.0.0
+  crypto: ^3.0.7
+  ed25519_edwards: ^0.3.1
+  hex: ^0.2.0
+  http: ^1.2.0
+  pointycastle: ^3.7.3
+  web3dart: ^2.7.3
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.25.0

@@ -1,0 +1,132 @@
+{
+  "protocol": "NOSP-1",
+  "warning": "Public synthetic test keys only. Never send real funds.",
+  "singlePartEnvelope": {
+    "description": "Small messageResult packet fitting in one UR frame.",
+    "json": {
+      "version": 1,
+      "kind": "messageResult",
+      "network": {
+        "chain": "ETH",
+        "name": "Ethereum",
+        "family": "evm",
+        "networkId": "eip155:1",
+        "nativeSymbol": "ETH",
+        "decimals": 18
+      },
+      "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "scheme": "eip191",
+      "createdAt": "1796774400000",
+      "payload": {
+        "text": "Hello NOSP-1 世界"
+      },
+      "requestId": "85618bc1fe8aeb05db9011d8ecd57023d2cfa9e10ea0d4fd38c384194f273aa1",
+      "id": "750396cc4a34d30fce38467da0dfdd1a8fd423fae208d15adcb50841f7aa8014",
+      "digest": "750396cc4a34d30fce38467da0dfdd1a8fd423fae208d15adcb50841f7aa8014"
+    },
+    "canonicalJsonWithoutDigest": "{\"createdAt\":\"1796774400000\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"ETH\",\"decimals\":18,\"family\":\"evm\",\"name\":\"Ethereum\",\"nativeSymbol\":\"ETH\",\"networkId\":\"eip155:1\"},\"payload\":{\"text\":\"Hello NOSP-1 世界\"},\"requestId\":\"85618bc1fe8aeb05db9011d8ecd57023d2cfa9e10ea0d4fd38c384194f273aa1\",\"scheme\":\"eip191\",\"sender\":\"0x7e5f4552091a69125d5dfcb7b8c2659029395bdf\",\"version\":1}",
+    "cborHex": "aa626964784037353033393663633461333464333066636533383436376461306466646431613866643432336661653230386431356164636235303834316637616138303134646b696e646d6d657373616765526573756c746664696765737478403735303339366363346133346433306663653338343637646130646664643161386664343233666165323038643135616463623530383431663761613830313466736368656d65666569703139316673656e646572782a307837653566343535323039316136393132356435646663623762386332363539303239333935626466676e6574776f726ba6646e616d6568457468657265756d65636861696e634554486666616d696c796365766d68646563696d616c7312696e6574776f726b4964686569703135353a316c6e617469766553796d626f6c63455448677061796c6f6164a164746578747348656c6c6f204e4f53502d3120e4b896e7958c6776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784038353631386263316665386165623035646239303131643865636435373032336432636661396531306561306434666433386333383431393466323733616131",
+    "urSingleFrame": "ur:nabox-signing/pkidinieksfzemecdyeoeseniaiaeehseoeeieeodyiyiaiheoeteeenemiehsdyieiyieieehhsetiyieeeeyeoiyhsiheydyetieehechsieiaidecdyeteeehiyemhshsetdyeheeiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzemecdyeoeseniaiaeehseoeeieeodyiyiaiheoeteeenemiehsdyieiyieieehhsetiyieeeeyeoiyhsiheydyetieehechsieiaidecdyeteeehiyemhshsetdyeheeiyjkiaisihjnihiyihinjoehesehiyjkihjtieihjpksdrdyksemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyiojtihjyktjljpjeoliejthsjnihisfejyisihjpihkpjnihiaishsinjtiafeghfdiyiyhsjninjzkkiaihkojnisieihiainjnhsjzjkbginjtihjyktjljpjegaieisihinjoehececftehjzjthsjyinkoihgukkjnidjljziafeghfdiojohskkjzjlhsieoyiejyihksjyjkfdihjzjzjlcxglgwgugddpehcxveromtvdmdlkiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzetecenehetidiaehiyihethsihiddyecieidesdyehehieetihiaieecemdyeyeoieeyiaiyhsesihehdyihhsdyieeeiyieeoetiaeoeteeeheseeiyeyemeohshsehtyuesnce"
+  },
+  "multiPartEnvelope": {
+    "description": "UTF-8 Unicode messageResult split across multiple 200-byte UR frames.",
+    "json": {
+      "version": 1,
+      "kind": "messageResult",
+      "network": {
+        "chain": "ETH",
+        "name": "Ethereum",
+        "family": "evm",
+        "networkId": "eip155:1",
+        "nativeSymbol": "ETH",
+        "decimals": 18
+      },
+      "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "scheme": "eip191",
+      "createdAt": "1796774400000",
+      "payload": {
+        "text": "界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界界"
+      },
+      "requestId": "b3f11a3c377d592334442f450077dc9da81e02c16d6e556ae252d5b9fc70475b",
+      "id": "61c060c95db13985ec9e6299cd173a7ab1c63e21df7e10c1234eb8d661e14679",
+      "digest": "61c060c95db13985ec9e6299cd173a7ab1c63e21df7e10c1234eb8d661e14679"
+    },
+    "cborHex": "aa626964784036316330363063393564623133393835656339653632393963643137336137616231633633653231646637653130633132333465623864363631653134363739646b696e646d6d657373616765526573756c746664696765737478403631633036306339356462313339383565633965363239396364313733613761623163363365323164663765313063313233346562386436363165313436373966736368656d65666569703139316673656e646572782a307837653566343535323039316136393132356435646663623762386332363539303239333935626466676e6574776f726ba6646e616d6568457468657265756d65636861696e634554486666616d696c796365766d68646563696d616c7312696e6574776f726b4964686569703135353a316c6e617469766553796d626f6c63455448677061796c6f6164a164746578747904b0e7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958ce7958c6776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784062336631316133633337376435393233333434343266343530303737646339646138316530326331366436653535366165323532643562396663373034373562",
+    "fragmentBytes": 200,
+    "urFrames": [
+      "ur:nabox-signing/1-9/lpadascfamjecyhsnlzchnhdsppkidinieksfzenehiadyendyiaesecieideheoesetecihiaesiheneyesesiaieehemeohsemhsidehiaeneoiheyehieiyemihehdyiaeheyeoeeihidetieenenehiheheeenemesiejeinjtiejnjnihjkjkhsioihgmihjkkpjzjyiyieinioihjkjyksfzenehiadyendyiaesecieideheoesetecihiaesiheneyesesiaieehemeohsemhsidehiaeneoiheyehieiyemihehdyiaeheyeoeeihidetieenenehiheheeenemesiyjkiaisihjnihiyihinjoehesehiyjkihjtieihjpksdrdyksemiheciyeeececeydyesehhsenjeoeltlo",
+      "ur:nabox-signing/2-9/lpaoascfamjecyhsnlzchnhdspeseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyiojtihjyktjljpjeoliejthsjnihisfejyisihjpihkpjnihiaishsinjtiafeghfdiyiyhsjninjzkkiaihkojnisieihiainjnhsjzjkbginjtihjyktjljpjegaieisihinjoehececftehjzjthsjyinkoihgukkjnidjljziafeghfdiojohskkjzjlhsieoyiejyihksjykkaapfvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkbbwnyagt",
+      "ur:nabox-signing/3-9/lpaxascfamjecyhsnlzchnhdspvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdsbtotoih",
+      "ur:nabox-signing/4-9/lpaaascfamjecyhsnlzchnhdsplkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdgutdfrih",
+      "ur:nabox-signing/5-9/lpahascfamjecyhsnlzchnhdspmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkhhosaxnn",
+      "ur:nabox-signing/6-9/lpamascfamjecyhsnlzchnhdspvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdpelbtnax",
+      "ur:nabox-signing/7-9/lpatascfamjecyhsnlzchnhdsplkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdswmoecks",
+      "ur:nabox-signing/8-9/lpayascfamjecyhsnlzchnhdspmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkvdmdlkiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzideoiyehehhseoiaeoememieeceseyeoeoeeeeeeeyaynslttp",
+      "ur:nabox-signing/9-9/lpasascfamjecyhsnlzchnhddniyeeecdydyememieiaesiehsetehihdyeyiaehenieenihececenhsiheyeceyieecidesiyiaemdyeeemecidcpbsrnas"
+    ]
+  },
+  "statusReportEnvelope": {
+    "description": "Advisory statusReport packet (scheme: nabox-status-v1).",
+    "json": {
+      "version": 1,
+      "kind": "statusReport",
+      "network": {
+        "chain": "ETH",
+        "name": "Ethereum",
+        "family": "evm",
+        "networkId": "eip155:1",
+        "nativeSymbol": "ETH",
+        "decimals": 18
+      },
+      "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "scheme": "nabox-status-v1",
+      "createdAt": "1796774400000",
+      "payload": {
+        "signedPacket": {
+          "version": 1,
+          "kind": "messageResult",
+          "network": {
+            "chain": "ETH",
+            "name": "Ethereum",
+            "family": "evm",
+            "networkId": "eip155:1",
+            "nativeSymbol": "ETH",
+            "decimals": 18
+          },
+          "sender": "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+          "scheme": "eip191",
+          "createdAt": "1796774400000",
+          "payload": {
+            "text": "Hello NOSP-1 世界",
+            "signature": "0xe6f0f7b5cbad7ad9e50b7c1d5873eb9b03450b5648e240d65c2d06ffd4527d27100c038fce891674e49c3e960f115489c9565beb32ba03d1bb3418ee6b1f3eec1c",
+            "messageDigest": "0x98b07bba3d58fd6803afd9b67126be35203fe63a55c75ee3f27fecd3f6c187bd"
+          },
+          "requestId": "85618bc1fe8aeb05db9011d8ecd57023d2cfa9e10ea0d4fd38c384194f273aa1",
+          "id": "71646cdeadaf1cba58675b847362d97b41e12de259c7b3a441bd712645bd9b6a",
+          "digest": "71646cdeadaf1cba58675b847362d97b41e12de259c7b3a441bd712645bd9b6a"
+        },
+        "observedAt": "2026-12-09T00:00:00.000Z",
+        "statuses": {
+          "0": {
+            "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "execution": "unknown",
+            "finality": "pending"
+          }
+        }
+      },
+      "requestId": "85618bc1fe8aeb05db9011d8ecd57023d2cfa9e10ea0d4fd38c384194f273aa1",
+      "id": "2118b0508f6ca5d264b85896c8168a1620bd0ea10a484712ed5f121890e604ed",
+      "digest": "2118b0508f6ca5d264b85896c8168a1620bd0ea10a484712ed5f121890e604ed"
+    },
+    "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"2118b0508f6ca5d264b85896c8168a1620bd0ea10a484712ed5f121890e604ed\",\"id\":\"2118b0508f6ca5d264b85896c8168a1620bd0ea10a484712ed5f121890e604ed\",\"kind\":\"statusReport\",\"network\":{\"chain\":\"ETH\",\"decimals\":18,\"family\":\"evm\",\"name\":\"Ethereum\",\"nativeSymbol\":\"ETH\",\"networkId\":\"eip155:1\"},\"payload\":{\"observedAt\":\"2026-12-09T00:00:00.000Z\",\"signedPacket\":{\"createdAt\":\"1796774400000\",\"digest\":\"71646cdeadaf1cba58675b847362d97b41e12de259c7b3a441bd712645bd9b6a\",\"id\":\"71646cdeadaf1cba58675b847362d97b41e12de259c7b3a441bd712645bd9b6a\",\"kind\":\"messageResult\",\"network\":{\"chain\":\"ETH\",\"decimals\":18,\"family\":\"evm\",\"name\":\"Ethereum\",\"nativeSymbol\":\"ETH\",\"networkId\":\"eip155:1\"},\"payload\":{\"messageDigest\":\"0x98b07bba3d58fd6803afd9b67126be35203fe63a55c75ee3f27fecd3f6c187bd\",\"signature\":\"0xe6f0f7b5cbad7ad9e50b7c1d5873eb9b03450b5648e240d65c2d06ffd4527d27100c038fce891674e49c3e960f115489c9565beb32ba03d1bb3418ee6b1f3eec1c\",\"text\":\"Hello NOSP-1 世界\"},\"requestId\":\"85618bc1fe8aeb05db9011d8ecd57023d2cfa9e10ea0d4fd38c384194f273aa1\",\"scheme\":\"eip191\",\"sender\":\"0x7e5f4552091a69125d5dfcb7b8c2659029395bdf\",\"version\":1},\"statuses\":{\"0\":{\"execution\":\"unknown\",\"finality\":\"pending\",\"transactionHash\":\"0x0000000000000000000000000000000000000000000000000000000000000000\"}}},\"requestId\":\"85618bc1fe8aeb05db9011d8ecd57023d2cfa9e10ea0d4fd38c384194f273aa1\",\"scheme\":\"nabox-status-v1\",\"sender\":\"0x7e5f4552091a69125d5dfcb7b8c2659029395bdf\",\"version\":1}",
+    "cborHex": "aa626964784032313138623035303866366361356432363462383538393663383136386131363230626430656131306134383437313265643566313231383930653630346564646b696e646c7374617475735265706f72746664696765737478403231313862303530386636636135643236346238353839366338313638613136323062643065613130613438343731326564356631323138393065363034656466736368656d656f6e61626f782d7374617475732d76316673656e646572782a307837653566343535323039316136393132356435646663623762386332363539303239333935626466676e6574776f726ba6646e616d6568457468657265756d65636861696e634554486666616d696c796365766d68646563696d616c7312696e6574776f726b4964686569703135353a316c6e617469766553796d626f6c63455448677061796c6f6164a3687374617475736573a16130a36866696e616c6974796770656e64696e6769657865637574696f6e67756e6b6e6f776e6f7472616e73616374696f6e4861736878423078303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030306a6f6273657276656441747818323032362d31322d30395430303a30303a30302e3030305a6c7369676e65645061636b6574aa626964784037313634366364656164616631636261353836373562383437333632643937623431653132646532353963376233613434316264373132363435626439623661646b696e646d6d657373616765526573756c746664696765737478403731363436636465616461663163626135383637356238343733363264393762343165313264653235396337623361343431626437313236343562643962366166736368656d65666569703139316673656e646572782a307837653566343535323039316136393132356435646663623762386332363539303239333935626466676e6574776f726ba6646e616d6568457468657265756d65636861696e634554486666616d696c796365766d68646563696d616c7312696e6574776f726b4964686569703135353a316c6e617469766553796d626f6c63455448677061796c6f6164a364746578747348656c6c6f204e4f53502d3120e4b896e7958c697369676e617475726578843078653666306637623563626164376164396535306237633164353837336562396230333435306235363438653234306436356332643036666664343532376432373130306330333866636538393136373465343963336539363066313135343839633935363562656233326261303364316262333431386565366231663365656331636d6d65737361676544696765737478423078393862303762626133643538666436383033616664396236373132366265333532303366653633613535633735656533663237666563643366366331383762646776657273696f6e01696372656174656441746d31373936373734343030303030697265717565737449647840383536313862633166653861656230356462393031316438656364353730323364326366613965313065613064346664333863333834313934663237336161316776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784038353631386263316665386165623035646239303131643865636435373032336432636661396531306561306434666433386333383431393466323733616131",
+    "cborByteLength": 1311,
+    "urFrames": [
+      "ur:nabox-signing/1-5/lpadahcfahctcytntyjefzhkaddwpkidinieksfzeyehehetiddyecdyetiyeniahsecieeyeneeideteceteseniaetehenethseheneydyidiedyihhsehdyhseeeteeemeheyihieeciyeheyehetesdyihendyeeihieiejeinjtiejzjkjyhsjykpjkgmihjojljpjyiyieinioihjkjyksfzeyehehetiddyecdyetiyeniahsecieeyeneeideteceteseniaetehenethseheneydyidiedyihhsehdyhseeeteeemeheyihieeciyeheyehetesdyihendyeeihieiyjkiaisihjnihjljthsidjlksdpjkjyhsjykpjkdpkoehiyjkihjtieihjpksdrdyksemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyiojtihjyktjljpjeoliejthsjnihisfejyisihjpihkpjnihiaishsinjtiafeghfdiyiyhsjninjzkkiaihkojnisieihiainjnhsjzjkbginjtihjyktjljpjegaieisaswtayki",
+      "ur:nabox-signing/2-5/lpaoahcfahctcytntyjefzhkaddwihinjoehececftehjzjthsjyinkoihgukkjnidjljziafeghfdiojohskkjzjlhsieotisjkjyhsjykpjkihjkoyhsdyotisiyinjthsjzinjykkiojoihjtieinjtioinihksihiakpjyinjljtiokpjtjejtjlktjtjljyjphsjtjkhsiajyinjljtfdhsjkisksfwdyksdydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydyimjlidjkihjpkoihiefpjykscseydyeyendpeheydpdyesghdydyftdydyftdydydmdydydyhtjzjkiniojtihiegdhsiajeihjypkidinieksfzemeheneeeniaieihhsiehsiyehiaidhsecetenemecideteeemeoeneyieesemideeehiheheyieiheyecesiaemideohseeeeehidieemeheyeneeecidieesidenhsiejeinjtiejnjnihjkjkhsioihgmjyvozmlk",
+      "ur:nabox-signing/3-5/lpaxahcfahctcytntyjefzhkaddwihjkkpjzjyiyieinioihjkjyksfzemeheneeeniaieihhsiehsiyehiaidhsecetenemecideteeemeoeneyieesemideeehiheheyieiheyecesiaemideohseeeeehidieemeheyeneeecidieesidenhsiyjkiaisihjnihiyihinjoehesehiyjkihjtieihjpksdrdyksemiheciyeeececeydyesehhseneseheyecieecieiyiaidemidetiaeyenecesdyeyeseoesecidieiyiojtihjyktjljpjeoliejthsjnihisfejyisihjpihkpjnihiaishsinjtiafeghfdiyiyhsjninjzkkiaihkojnisieihiainjnhsjzjkbginjtihjyktjljpjegaieisihinjoehececftehjzjthsjyinkoihgukkjnidjljziafeghfdiojohskkjzjlhsieotiejyihksjyjkfdihjzjzjlcxglgwgugddpehcxveromtvdmdlkinjkiniojthsjykpjpihkslrdyksiheniydyiyemideciaidhsieemhsieesihecdyidtetihk",
+      "ur:nabox-signing/4-5/lpaaahcfahctcytntyjefzhkaddwidemiaehieecetemeoihidesiddyeoeeecdyideceneeetiheyeedyieeneciaeyiedyeniyiyieeeeceyemieeyemehdydyiadyeoetiyiaihetesehenemeeiheeesiaeoihesendyiyeheheceeetesiaesecenecidihideoeyidhsdyeoieehidideoeeehetihihenidehiyeoihihiaehiajnjnihjkjkhsioihfyinioihjkjyksfwdyksesetiddyemididhseoieecetiyieenetdyeohsiyieesidenemeheyenidiheoeceydyeoiyiheneohsececiaemecihiheoiyeyemiyihiaieeoiyeniaehetemidieiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzetecenehetidiaehiyihethsihiddyecieidesdyehehieetihiaieecemdyeyeoieeyiaiyhsesihehdyihhsdyieeeiyieeoetiaeoeteeeheseeiyeyemeohsecbydmss",
+      "ur:nabox-signing/5-5/lpahahcfahctcytntyjefzhdjlhsehiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzetecenehetidiaehiyihethsihiddyecieidesdyehehieetihiaieecemdyeyeoieeyiaiyhsesihehdyihhsdyieeeiyieeoetiaeoeteeeheseeiyeyemeohshsehbkcsfykk"
+    ]
+  }
+}

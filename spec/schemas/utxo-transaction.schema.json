@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nabox.io/schemas/nosp-1/utxo-transaction.schema.json",
+  "title": "NOSP-1 UTXO Native Coin Payload (scheme: utxo-transaction-v1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["transactions", "transactionCount"],
+  "properties": {
+    "transactions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "$ref": "#/$defs/utxoTransaction"
+      }
+    },
+    "transactionCount": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "btcReplacementOf": {
+      "$ref": "packet-v1.schema.json",
+      "description": "Optional root unsigned request packet for same-input replacement candidates (BTC, LTC, DOGE)."
+    }
+  },
+  "$defs": {
+    "decimalUint": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,19})$"
+    },
+    "lowerHex": {
+      "type": "string",
+      "pattern": "^(?:[0-9a-f]{2})+$"
+    },
+    "utxoInput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["txid", "vout", "amount", "scriptPubKey", "previousRaw"],
+      "properties": {
+        "txid": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "vout": { "type": "integer", "minimum": 0 },
+        "amount": { "$ref": "#/$defs/decimalUint" },
+        "scriptPubKey": { "$ref": "#/$defs/lowerHex" },
+        "previousRaw": { "$ref": "#/$defs/lowerHex", "maxLength": 196608 }
+      }
+    },
+    "utxoOutput": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["amount", "scriptPubKey"],
+      "properties": {
+        "amount": { "$ref": "#/$defs/decimalUint" },
+        "scriptPubKey": { "$ref": "#/$defs/lowerHex" }
+      }
+    },
+    "utxoTransaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "inputs",
+        "outputs",
+        "to",
+        "amount",
+        "fee",
+        "feeRate",
+        "virtualSize",
+        "lockTime",
+        "replaceable",
+        "sighash",
+        "unsignedRaw",
+        "assetProtection"
+      ],
+      "properties": {
+        "inputs": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": { "$ref": "#/$defs/utxoInput" }
+        },
+        "outputs": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": { "$ref": "#/$defs/utxoOutput" }
+        },
+        "to": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "amount": { "$ref": "#/$defs/decimalUint" },
+        "fee": { "$ref": "#/$defs/decimalUint" },
+        "feeRate": { "$ref": "#/$defs/decimalUint" },
+        "virtualSize": { "$ref": "#/$defs/decimalUint" },
+        "lockTime": { "const": "0" },
+        "replaceable": { "type": "boolean" },
+        "sighash": { "type": "string", "enum": ["0", "1", "65"] },
+        "unsignedRaw": { "$ref": "#/$defs/lowerHex", "maxLength": 196608 },
+        "assetProtection": { "const": "unverified" },
+        "nativeOnlyAcknowledged": { "type": "boolean" },
+        "publicKeyHex": {
+          "type": "string",
+          "pattern": "^(02|03)[0-9a-fA-F]{64}$"
+        },
+        "rawSigned": {
+          "$ref": "#/$defs/lowerHex",
+          "maxLength": 196608,
+          "description": "Present only in transactionResult."
+        },
+        "transactionHash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "Present only in transactionResult."
+        }
+      }
+    }
+  }
+}

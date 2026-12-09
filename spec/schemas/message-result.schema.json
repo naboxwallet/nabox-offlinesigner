@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nabox.io/schemas/nosp-1/message-result.schema.json",
+  "title": "NOSP-1 Message & PSBT Payload (kind: messageResult)",
+  "description": "Unsigned message/PSBT requests contain only 'text'. Signed results preserve exact 'text', add 'signature', and include scheme-defined cross-check fields ('messageDigest' or 'publicKey').",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["text"],
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "Exact UTF-8 message, 0x-hex bytes, EIP-712 JSON string, Aptos message JSON string, or BTC PSBT bundle JSON string."
+    },
+    "signature": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Scheme-formatted signature or JSON array of signed PSBT hex strings. MUST be absent in requests and present in results."
+    },
+    "messageDigest": {
+      "type": "string",
+      "pattern": "^(?:0x)?[0-9a-f]{64}$",
+      "description": "Cross-check digest for EVM, TRON, Sui, and UTXO schemes."
+    },
+    "publicKey": {
+      "type": "string",
+      "pattern": "^(?:0x)?[0-9a-fA-F]{64}$",
+      "description": "Required for aptos-sign-message results because Aptos addresses are one-way SHA3-256 hashes."
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "protocol": "NOSP-1",
+  "privateKeyHex": "0000000000000000000000000000000000000000000000000000000000000001",
+  "sender": "NERVEepb685bFaWhmiX6Z5hayrS8YX44V1nk26",
+  "recipient": "NERVEepb61HjX6942DAWXHS5pmWnKvzhEykTbB",
+  "nativeNvtTransfer": {
+    "request": {
+      "json": {
+        "version": 1,
+        "kind": "transactionRequest",
+        "network": {
+          "chain": "NERVE",
+          "name": "NERVE Network",
+          "family": "nerve",
+          "networkId": "nerve:mainnet",
+          "nativeSymbol": "NVT",
+          "decimals": 8
+        },
+        "sender": "NERVEepb685bFaWhmiX6Z5hayrS8YX44V1nk26",
+        "scheme": "nerve-transaction",
+        "createdAt": "1796774400000",
+        "payload": {
+          "transactionCount": 1,
+          "transactions": [
+            {
+              "unsignedHex": "0200009a186b114e4f53502d31204e45525645206d656d6f008c0117090001751e76e8199196d454941c45d1b3a323f1433bd60900010080d1f0080000000000000000000000000000000000000000000000000000000008ab12cd34ef56789000011709000106afd46bcdfd22ef94ac122aa11f241244a37ecc0900010080d1f008000000000000000000000000000000000000000000000000000000000000000000000000"
+            }
+          ]
+        },
+        "requestId": "3838d800cebb30ffbf139170ad41fcbd3ebe2398890e424eaa059bb1dc435221",
+        "id": "3b053c96c00c4b5ef90d5fc0e0a9d179ca8367bc7b347371a1a5f6c023bb8b36",
+        "digest": "3b053c96c00c4b5ef90d5fc0e0a9d179ca8367bc7b347371a1a5f6c023bb8b36"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"3b053c96c00c4b5ef90d5fc0e0a9d179ca8367bc7b347371a1a5f6c023bb8b36\",\"id\":\"3b053c96c00c4b5ef90d5fc0e0a9d179ca8367bc7b347371a1a5f6c023bb8b36\",\"kind\":\"transactionRequest\",\"network\":{\"chain\":\"NERVE\",\"decimals\":8,\"family\":\"nerve\",\"name\":\"NERVE Network\",\"nativeSymbol\":\"NVT\",\"networkId\":\"nerve:mainnet\"},\"payload\":{\"transactionCount\":1,\"transactions\":[{\"unsignedHex\":\"0200009a186b114e4f53502d31204e45525645206d656d6f008c0117090001751e76e8199196d454941c45d1b3a323f1433bd60900010080d1f0080000000000000000000000000000000000000000000000000000000008ab12cd34ef56789000011709000106afd46bcdfd22ef94ac122aa11f241244a37ecc0900010080d1f008000000000000000000000000000000000000000000000000000000000000000000000000\"}]},\"requestId\":\"3838d800cebb30ffbf139170ad41fcbd3ebe2398890e424eaa059bb1dc435221\",\"scheme\":\"nerve-transaction\",\"sender\":\"NERVEepb685bFaWhmiX6Z5hayrS8YX44V1nk26\",\"version\":1}",
+      "cborHex": "aa626964784033623035336339366330306334623565663930643566633065306139643137396361383336376263376233343733373161316135663663303233626238623336646b696e64727472616e73616374696f6e526571756573746664696765737478403362303533633936633030633462356566393064356663306530613964313739636138333637626337623334373337316131613566366330323362623862333666736368656d65716e657276652d7472616e73616374696f6e6673656e64657278264e4552564565706236383562466157686d6958365a356861797253385958343456316e6b3236676e6574776f726ba6646e616d656d4e45525645204e6574776f726b65636861696e654e455256456666616d696c79656e6572766568646563696d616c7308696e6574776f726b49646d6e657276653a6d61696e6e65746c6e617469766553796d626f6c634e5654677061796c6f6164a26c7472616e73616374696f6e7381a16b756e7369676e656448657879014c3032303030303961313836623131346534663533353032643331323034653435353235363435323036643635366436663030386330313137303930303031373531653736653831393931393664343534393431633435643162336133323366313433336264363039303030313030383064316630303830303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303038616231326364333465663536373839303030303131373039303030313036616664343662636466643232656639346163313232616131316632343132343461333765636330393030303130303830643166303038303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030707472616e73616374696f6e436f756e74016776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784033383338643830306365626233306666626631333931373061643431666362643365626532333938383930653432346561613035396262316463343335323231",
+      "cborByteLength": 841,
+      "urFrames": [
+        "ur:nabox-signing/1-3/lpadaxcfaxgacyoyuyknbzhkaddwpkidinieksfzeoiddyeceoiaeseniadydyiaeeidecihiyesdyieeciyiadyihdyhsesieehemesiahseteoenemidiaemideoeeemeoemehhsehhseciyeniadyeyeoididetideoeniejeinjtiejpjyjphsjtjkhsiajyinjljtgmihjskpihjkjyiyieinioihjkjyksfzeoiddyeceoiaeseniadydyiaeeidecihiyesdyieeciyiadyihdyhsesieehemesiahseteoenemidiaemideoeeemeoemehhsehhseciyeniadyeyeoididetideoeniyjkiaisihjnihjsjtihjpkoihdpjyjphsjtjkhsiajyinjljtiyjkihjtieihjpksdsglfegmhffeihjoidenetecidfghshgisjninhdenhtecishskkjpguethkhdeeeehfehjtjeeyeniojtihjyktjljpjeoliejthsjnihjnglfegmhffecxglihjyktjljpjeihiaishsinjtihglfegmhffeiyiyhsjninjzkkihjtihjpkoihisieihiainjnhsjzfyynytaa",
+        "ur:nabox-signing/2-3/lpaoaxcfaxgacyoyuyknbzhkaddwjkayinjtihjyktjljpjegaiejnjtihjpkoihftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziaglhfghiojohskkjzjlhsieoejzjyjphsjtjkhsiajyinjljtjklyoyjekpjtjkiniojtihiefdihkskkadgsdyeydydydydyeshsehetenideheheeiheeiyeceoecdyeyieeoeheydyeeiheeececeyeceneeeceydyenieenecenieeniydydyetiadyehehemdyesdydydyehemecehihemenihetehesesehesenieeeeceeeseeehiaeeecieehideohseoeyeoiyeheeeoeoidieendyesdydydyehdydyetdyieehiydydyetdydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydyethsideheyiaieeoeeihiyecenemetesdydydydyehehemdyesdydydyehdyenhsiyieeeenidiaieiyieeyeycfaacegd",
+        "ur:nabox-signing/3-3/lpaxaxcfaxgacyoyuyknbzhdwnihiyeseehsiaeheyeyhshsehehiyeyeeeheyeeeehseoemihiaiadyesdydydyehdydyetdyieehiydydyetdydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydyjojyjphsjtjkhsiajyinjljtfxjlkpjtjyadiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeoeteoetieetdydyiaihidideodyiyiyidiyeheoesehemdyhsieeeehiyiaidieeoihidiheyeoesetetesdyiheeeyeeihhshsdyecesididehieiaeeeoeceyeyehwdwzemcn"
+      ]
+    },
+    "result": {
+      "json": {
+        "version": 1,
+        "kind": "transactionResult",
+        "network": {
+          "chain": "NERVE",
+          "name": "NERVE Network",
+          "family": "nerve",
+          "networkId": "nerve:mainnet",
+          "nativeSymbol": "NVT",
+          "decimals": 8
+        },
+        "sender": "NERVEepb685bFaWhmiX6Z5hayrS8YX44V1nk26",
+        "scheme": "nerve-transaction",
+        "createdAt": "1796774400000",
+        "payload": {
+          "transactionCount": 1,
+          "transactions": [
+            {
+              "unsignedHex": "0200009a186b114e4f53502d31204e45525645206d656d6f008c0117090001751e76e8199196d454941c45d1b3a323f1433bd60900010080d1f0080000000000000000000000000000000000000000000000000000000008ab12cd34ef56789000011709000106afd46bcdfd22ef94ac122aa11f241244a37ecc0900010080d1f008000000000000000000000000000000000000000000000000000000000000000000000000",
+              "rawSigned": "0200009a186b114e4f53502d31204e45525645206d656d6f008c0117090001751e76e8199196d454941c45d1b3a323f1433bd60900010080d1f0080000000000000000000000000000000000000000000000000000000008ab12cd34ef56789000011709000106afd46bcdfd22ef94ac122aa11f241244a37ecc0900010080d1f00800000000000000000000000000000000000000000000000000000000000000000000000069210279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798463044022058ef15453f0b5d45a84744a2f08157ffade81736811bfe44ae640aaa10a31291022052cdc63df77ea2bab07453e0c4433606ef78f5430a436908e958eff3404a8b8b",
+              "transactionHash": "040aabf8d6097d4de8c16d2507588d049304dc152b6fa62873ab4abae710b3a9"
+            }
+          ]
+        },
+        "requestId": "3838d800cebb30ffbf139170ad41fcbd3ebe2398890e424eaa059bb1dc435221",
+        "id": "5d36146f678889169792dd1b87c74af56063cceb63e5d111f78b6c44d5c5ccea",
+        "digest": "5d36146f678889169792dd1b87c74af56063cceb63e5d111f78b6c44d5c5ccea"
+      },
+      "canonicalJson": "{\"createdAt\":\"1796774400000\",\"digest\":\"5d36146f678889169792dd1b87c74af56063cceb63e5d111f78b6c44d5c5ccea\",\"id\":\"5d36146f678889169792dd1b87c74af56063cceb63e5d111f78b6c44d5c5ccea\",\"kind\":\"transactionResult\",\"network\":{\"chain\":\"NERVE\",\"decimals\":8,\"family\":\"nerve\",\"name\":\"NERVE Network\",\"nativeSymbol\":\"NVT\",\"networkId\":\"nerve:mainnet\"},\"payload\":{\"transactionCount\":1,\"transactions\":[{\"rawSigned\":\"0200009a186b114e4f53502d31204e45525645206d656d6f008c0117090001751e76e8199196d454941c45d1b3a323f1433bd60900010080d1f0080000000000000000000000000000000000000000000000000000000008ab12cd34ef56789000011709000106afd46bcdfd22ef94ac122aa11f241244a37ecc0900010080d1f00800000000000000000000000000000000000000000000000000000000000000000000000069210279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798463044022058ef15453f0b5d45a84744a2f08157ffade81736811bfe44ae640aaa10a31291022052cdc63df77ea2bab07453e0c4433606ef78f5430a436908e958eff3404a8b8b\",\"transactionHash\":\"040aabf8d6097d4de8c16d2507588d049304dc152b6fa62873ab4abae710b3a9\",\"unsignedHex\":\"0200009a186b114e4f53502d31204e45525645206d656d6f008c0117090001751e76e8199196d454941c45d1b3a323f1433bd60900010080d1f0080000000000000000000000000000000000000000000000000000000008ab12cd34ef56789000011709000106afd46bcdfd22ef94ac122aa11f241244a37ecc0900010080d1f008000000000000000000000000000000000000000000000000000000000000000000000000\"}]},\"requestId\":\"3838d800cebb30ffbf139170ad41fcbd3ebe2398890e424eaa059bb1dc435221\",\"scheme\":\"nerve-transaction\",\"sender\":\"NERVEepb685bFaWhmiX6Z5hayrS8YX44V1nk26\",\"version\":1}",
+      "cborHex": "aa626964784035643336313436663637383838393136393739326464316238376337346166353630363363636562363365356431313166373862366334346435633563636561646b696e64717472616e73616374696f6e526573756c746664696765737478403564333631343666363738383839313639373932646431623837633734616635363036336363656236336535643131316637386236633434643563356363656166736368656d65716e657276652d7472616e73616374696f6e6673656e64657278264e4552564565706236383562466157686d6958365a356861797253385958343456316e6b3236676e6574776f726ba6646e616d656d4e45525645204e6574776f726b65636861696e654e455256456666616d696c79656e6572766568646563696d616c7308696e6574776f726b49646d6e657276653a6d61696e6e65746c6e617469766553796d626f6c634e5654677061796c6f6164a26c7472616e73616374696f6e7381a3697261775369676e6564790220303230303030396131383662313134653466353335303264333132303465343535323536343532303664363536643666303038633031313730393030303137353165373665383139393139366434353439343163343564316233613332336631343333626436303930303031303038306431663030383030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303861623132636433346566353637383930303030313137303930303031303661666434366263646664323265663934616331323261613131663234313234346133376563633039303030313030383064316630303830303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303036393231303237396265363637656639646362626163353561303632393563653837306230373032396266636462326463653238643935396632383135623136663831373938343633303434303232303538656631353435336630623564343561383437343461326630383135376666616465383137333638313162666534346165363430616161313061333132393130323230353263646336336466373765613262616230373435336530633434333336303665663738663534333061343336393038653935386566663334303461386238626b756e7369676e656448657879014c30323030303039613138366231313465346635333530326433313230346534353532353634353230366436353664366630303863303131373039303030313735316537366538313939313936643435343934316334356431623361333233663134333362643630393030303130303830643166303038303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030386162313263643334656635363738393030303031313730393030303130366166643436626364666432326566393461633132326161313166323431323434613337656363303930303031303038306431663030383030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030306f7472616e73616374696f6e48617368784030343061616266386436303937643464653863313664323530373538386430343933303464633135326236666136323837336162346162616537313062336139707472616e73616374696f6e436f756e74016776657273696f6e01696372656174656441746d3137393637373434303030303069726571756573744964784033383338643830306365626233306666626631333931373061643431666362643365626532333938383930653432346561613035396262316463343335323231",
+      "cborByteLength": 1479,
+      "urFrames": [
+        "ur:nabox-signing/1-5/lpadahcfahstcyfhwnimsphkaddwpkidinieksfzecieeoeneheeeniyenemetetetesehenesemeseyieieehidetemiaemeehsiyecendyeneoiaiaihideneoihecieehehehiyemetideniaeeeeieeciaeciaiaihhsiejeinjtiejsjyjphsjtjkhsiajyinjljtgmihjkkpjzjyiyieinioihjkjyksfzecieeoeneheeeniyenemetetetesehenesemeseyieieehidetemiaemeehsiyecendyeneoiaiaihideneoihecieehehehiyemetideniaeeeeieeciaeciaiaihhsiyjkiaisihjnihjsjtihjpkoihdpjyjphsjtjkhsiajyinjljtiyjkihjtieihjpksdsglfegmhffeihjoidenetecidfghshgisjninhdenhtecishskkjpguethkhdeeeehfehjtjeeyeniojtihjyktjljpjeoliejthsjnihjnglfegmhffecxglihjyktjljpjeihiaishsinjtihglfegmhffeiyiyhsjninjzkkihjtihjpkoihisieihiainjnhsjzjkrpwttbkg",
+        "ur:nabox-signing/2-5/lpaoahcfahstcyfhwnimsphkaddwayinjtihjyktjljpjegaiejnjtihjpkoihftjnhsinjtjtihjyjzjthsjyinkoihgukkjnidjljziaglhfghiojohskkjzjlhsieoejzjyjphsjtjkhsiajyinjljtjklyotinjphsktguiniojtihiekkaocxdyeydydydydyeshsehetenideheheeiheeiyeceoecdyeyieeoeheydyeeiheeececeyeceneeeceydyenieenecenieeniydydyetiadyehehemdyesdydydyehemecehihemenihetehesesehesenieeeeceeeseeehiaeeecieehideohseoeyeoiyeheeeoeoidieendyesdydydyehdydyetdyieehiydydyetdydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydyethsideheyiaieeoeeihiyecenemetesdydydydyehehemdyesdydydyehdyenhsiyieeeenidiaieiyieeyeyihiyesihjzjnwz",
+        "ur:nabox-signing/3-5/lpaxahcfahstcyfhwnimsphkaddweehsiaeheyeyhshsehehiyeyeeeheyeeeehseoemihiaiadyesdydydyehdydyetdyieehiydydyetdydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydyeneseyehdyeyemesidihenenemihiyesieiaididhsiaecechsdyeneyeseciaihetemdyiddyemdyeyesidiyiaieideyieiaiheyetieesecesiyeyetehecideheniyetehemeseteeeneodyeeeedyeyeydyecetihiyeheceeeceoiydyidecieeeechseteeemeeeehseyiydyetehecemiyiyhsieihetehemeoenetehehidiyiheeeehsiheneedyhshshsehdyhseoeheyesehdyeyeydyeceyiaieiaeneoieiyememihhseyidhsiddyemeeeceoihdyiaeeeeeoeoendyenihiyemetiyeceeeodyjofeyaqd",
+        "ur:nabox-signing/4-5/lpaaahcfahstcyfhwnimsphkaddwhseeeoenesdyetihesecetihiyiyeoeedyeehsetidetidjekpjtjkiniojtihiefdihkskkadgsdyeydydydydyeshsehetenideheheeiheeiyeceoecdyeyieeoeheydyeeiheeececeyeceneeeceydyenieenecenieeniydydyetiadyehehemdyesdydydyehemecehihemenihetehesesehesenieeeeceeeseeehiaeeecieehideohseoeyeoiyeheeeoeoidieendyesdydydyehdydyetdyieehiydydyetdydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydyethsideheyiaieeoeeihiyecenemetesdydydydyehehemdyesdydydyehdyenhsiyieeeenidiaieiyieeyeyihiyeseehsiaeheyeyhshsehehiyeyeeeheyeeeehseoemihiaiadyesdydydyehdydyetdyieehiydydyetdydyaokkdsbe",
+        "ur:nabox-signing/5-5/lpahahcfahstcyfhwnimsphkadchdydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydydyjljyjphsjtjkhsiajyinjljtfdhsjkisksfzdyeedyhshsidiyetieendyesemieeeieihetiaehenieeyecdyemecetetiedyeeeseodyeeieiaeheceyideniyhseneyetemeohsideehsidhsihemehdyideohsesjojyjphsjtjkhsiajyinjljtfxjlkpjtjyadiokoihjpjkinjljtadiniajpihhsjyihiefpjyjnehemesenememeeeedydydydydyinjpihjskpihjkjygaieksfzeoeteoetieetdydyiaihidideodyiyiyidiyeheoesehemdyhsieeeehiyiaidieeoihidiheyeoesetetesdyiheeeyeeihhshsdyecesididehieiaeeeoeceyeyehryhekkos"
+      ]
+    }
+  }
+}
